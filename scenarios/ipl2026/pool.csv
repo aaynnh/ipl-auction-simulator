@@ -1,0 +1,353 @@
+entry_id,player,canonical_player_id,overseas,role_use,anchor_cr,p_sold,has_ipl_history,career_matches,actual_status,actual_buyer,actual_called,base_lakh,actual_price_lakh
+2026-0001,Cameron Green,P_eaa76d3c,1,batter,7.2469,0.9531,1,29.0,sold,KKR,yes,200,2520.0
+2026-0002,Matheesha Pathirana,P_64839cb3,1,bowler,6.2561,0.9046,1,32.0,sold,KKR,yes,200,1800.0
+2026-0003,Prashant Veer,P_e148e6bd,0,allrounder,0.5018,0.1564,0,0.0,sold,CSK,yes,30,1420.0
+2026-0004,Kartik Sharma,P_7b679de5,0,batter,0.5018,0.1564,0,0.0,sold,CSK,yes,30,1420.0
+2026-0005,Liam Livingstone,P_50c6bc2b,1,allrounder,6.643,0.8967,1,49.0,sold,SRH,yes,200,1300.0
+2026-0006,Mustafizur Rahman,P_0a8fce53,1,bowler,3.3949,0.2948,1,60.0,sold,KKR,yes,200,920.0
+2026-0007,Josh Inglis,P_989889ff,1,batter,9.2658,0.6562,1,12.0,sold,LSG,yes,200,860.0
+2026-0008,Auqib Nabi,P_7c3c0337,0,allrounder,0.5232,0.1404,0,0.0,sold,DC,yes,30,840.0
+2026-0009,Ravi Bishnoi,P_df064e1a,0,bowler,6.4517,0.9447,1,77.0,sold,RR,yes,200,720.0
+2026-0010,Venkatesh Iyer,P_a24be938,0,allrounder,7.7295,0.9481,1,61.0,sold,RCB,yes,200,700.0
+2026-0011,Jason Holder,P_0f721006,1,allrounder,3.0215,0.3424,1,46.0,sold,GT,yes,200,700.0
+2026-0012,Rahul Chahar,P_2ed569a0,0,bowler,1.7053,0.7437,1,79.0,sold,CSK,yes,100,520.0
+2026-0013,Mangesh Yadav,U_60dd22c9,0,allrounder,0.5018,0.1564,0,0.0,sold,RCB,yes,30,520.0
+2026-0014,Ben Dwarshuis,P_e1b9f3a9,1,allrounder,1.7226,0.1103,0,0.0,sold,PBKS,yes,100,440.0
+2026-0015,Pathum Nissanka,P_8ee36b18,1,batter,1.4226,0.1713,0,0.0,sold,DC,yes,75,400.0
+2026-0016,Tejasvi Singh,U_3b3abdcb,0,batter,0.5232,0.1404,0,0.0,sold,KKR,yes,30,300.0
+2026-0017,Cooper Connolly,P_fe366f34,1,allrounder,3.8945,0.3483,0,0.0,sold,PBKS,yes,200,300.0
+2026-0018,Jack Edwards,U_9c429176,1,allrounder,0.944,0.1426,0,0.0,sold,SRH,yes,50,300.0
+2026-0019,Mukul Choudhary,P_1c84109e,0,batter,0.5018,0.1564,0,0.0,sold,LSG,yes,30,260.0
+2026-0020,Adam Milne,P_350bb1b1,1,bowler,2.9541,0.2466,1,10.0,sold,RR,yes,200,240.0
+2026-0021,Akshat Raghuwanshi,P_d8d67045,0,batter,0.5257,0.135,0,0.0,sold,LSG,yes,30,220.0
+2026-0022,David Miller,P_d67d5f00,1,batter,4.6507,0.9202,1,141.0,sold,DC,yes,200,200.0
+2026-0023,Wanindu Hasaranga,P_a97c8ec2,1,allrounder,4.5733,0.7687,1,37.0,sold,LSG,yes,200,200.0
+2026-0024,Rachin Ravindra,P_ba5e1069,1,allrounder,5.2822,0.876,1,18.0,sold,KKR,yes,200,200.0
+2026-0025,Finn Allen,P_bf74b130,1,batter,3.6551,0.2715,0,0.0,sold,KKR,yes,200,200.0
+2026-0026,Ben Duckett,U_b9ae5a65,1,batter,3.752,0.288,0,0.0,sold,DC,yes,200,200.0
+2026-0027,Jacob Duffy,P_dadbdb68,1,bowler,3.8945,0.3483,0,0.0,sold,RCB,yes,200,200.0
+2026-0028,Matt Henry,P_e84ac20c,1,bowler,2.8983,0.2323,1,6.0,sold,CSK,yes,200,200.0
+2026-0029,Anrich Nortje,P_acdc62f5,1,bowler,4.4998,0.6979,1,48.0,sold,LSG,yes,200,200.0
+2026-0030,Akeal Hosein,P_4d7f517e,1,bowler,3.2926,0.2495,1,1.0,sold,CSK,yes,200,200.0
+2026-0031,Tom Banton,P_25f7b7d6,1,batter,3.1262,0.4083,1,2.0,sold,GT,yes,200,200.0
+2026-0032,Kyle Jamieson,P_68c56d09,1,bowler,3.1695,0.3385,1,13.0,sold,DC,yes,200,200.0
+2026-0033,Lungi Ngidi,P_f834dcfc,1,bowler,2.6864,0.578,1,16.0,sold,DC,yes,200,200.0
+2026-0034,Matthew Short,P_a90e53ec,1,allrounder,2.2442,0.315,1,6.0,sold,CSK,yes,150,150.0
+2026-0035,Tim Seifert,P_4663bd23,1,batter,2.4165,0.326,1,3.0,sold,KKR,yes,150,150.0
+2026-0036,Salil Arora,P_d7423da1,0,batter,0.5232,0.1404,0,0.0,sold,SRH,yes,30,150.0
+2026-0037,Quinton de Kock,P_372455c4,1,batter,2.132,0.7232,1,115.0,sold,MI,yes,100,100.0
+2026-0038,Akash Deep,P_0a67aec0,0,bowler,2.3328,0.7437,1,14.0,sold,KKR,yes,100,100.0
+2026-0039,Naman Tiwari,U_941ce92c,0,bowler,0.5232,0.1404,0,0.0,sold,LSG,yes,30,100.0
+2026-0040,Ravi Singh,P_548516a6,0,batter,0.5018,0.1564,0,0.0,sold,RR,yes,30,95.0
+2026-0041,Sushant Mishra,P_92500ad5,0,bowler,0.5018,0.1564,0,0.0,sold,RR,yes,30,90.0
+2026-0042,Ashok Sharma,P_50c09020,0,bowler,0.5186,0.1386,0,0.0,sold,GT,yes,30,90.0
+2026-0043,Sarfaraz Khan,P_f088b960,0,batter,1.0668,0.1711,1,50.0,sold,CSK,yes,75,75.0
+2026-0044,Prithvi Shaw,P_8b3e9c7c,0,batter,1.0953,0.4212,1,79.0,sold,DC,yes,75,75.0
+2026-0045,Shivam Mavi,P_c38d3503,0,bowler,1.0002,0.1698,1,32.0,sold,SRH,yes,75,75.0
+2026-0046,Rahul Tripathi,P_77255a9e,0,batter,1.3722,0.7696,1,100.0,sold,KKR,yes,75,75.0
+2026-0047,Zak Foulkes,U_6bd87268,1,allrounder,1.4226,0.1713,0,0.0,sold,CSK,yes,75,75.0
+2026-0048,Jordan Cox,U_33f7f901,1,batter,1.4132,0.1472,0,0.0,sold,RCB,yes,75,75.0
+2026-0049,Kuldeep Sen,P_2e78f685,0,bowler,1.1324,0.2541,1,12.0,sold,RR,yes,75,75.0
+2026-0050,Luke Wood,P_65b6943c,1,bowler,1.23,0.1666,1,2.0,sold,GT,yes,75,75.0
+2026-0051,Aman Khan,P_378daa89,0,allrounder,0.4351,0.1759,1,12.0,sold,CSK,yes,30,40.0
+2026-0052,Shivang Kumar,P_7b44eb3e,0,allrounder,0.5018,0.1564,0,0.0,sold,SRH,yes,30,30.0
+2026-0053,Kartik Tyagi,P_5d2eea49,0,bowler,0.3593,0.1003,1,20.0,sold,KKR,yes,30,30.0
+2026-0054,Yash Raj Punja,P_02dfebbe,0,bowler,0.5018,0.1564,0,0.0,sold,RR,yes,30,30.0
+2026-0055,Vignesh Puthur,P_1e030637,0,bowler,0.671,0.5928,1,5.0,sold,RR,yes,30,30.0
+2026-0056,Prashant Solanki,P_c695b423,0,bowler,0.4168,0.183,1,2.0,sold,KKR,yes,30,30.0
+2026-0057,Danish Malewar,P_9e6032fa,0,batter,0.5018,0.1564,0,0.0,sold,MI,yes,30,30.0
+2026-0058,Aman Rao,U_297a2ff4,0,batter,0.5018,0.1564,0,0.0,sold,RR,yes,30,30.0
+2026-0059,Satvik Deswal,U_a738ae3a,0,allrounder,0.5018,0.1564,0,0.0,sold,RCB,yes,30,30.0
+2026-0060,Vicky Ostwal,U_f46e3cb4,0,allrounder,0.5221,0.1408,0,0.0,sold,RCB,yes,30,30.0
+2026-0061,Mayank Rawat,P_2b801189,0,allrounder,0.5257,0.135,0,0.0,sold,MI,yes,30,30.0
+2026-0062,Sakib Hussain,P_280fff14,0,bowler,0.5198,0.1373,0,0.0,sold,SRH,yes,30,30.0
+2026-0063,Mohammad Izhar,U_82129bb8,0,bowler,0.5018,0.1564,0,0.0,sold,MI,yes,30,30.0
+2026-0064,Onkar Tarmale,U_d731bc42,0,bowler,0.5018,0.1564,0,0.0,sold,SRH,yes,30,30.0
+2026-0065,Prithvi Raj,P_cfa4bd2b,0,bowler,0.4858,0.1052,1,2.0,sold,GT,yes,30,30.0
+2026-0066,Praveen Dubey,P_ed5a5510,0,bowler,0.4842,0.2451,1,5.0,sold,PBKS,yes,30,30.0
+2026-0067,Sahil Parekh,U_17e405b0,0,batter,0.5018,0.1564,0,0.0,sold,DC,yes,30,30.0
+2026-0068,Amit Kumar,U_2f249e2e,0,bowler,0.5018,0.1564,0,0.0,sold,SRH,yes,30,30.0
+2026-0069,Vishal Nishad,U_1a6864be,0,allrounder,0.5018,0.1564,0,0.0,sold,PBKS,yes,30,30.0
+2026-0070,Atharva Ankolekar,P_d6cd318e,0,allrounder,0.5125,0.0995,0,0.0,sold,MI,yes,30,30.0
+2026-0071,Praful Hinge,P_ece7b6b3,0,bowler,0.5018,0.1564,0,0.0,sold,SRH,yes,30,30.0
+2026-0072,Krains Fuletra,U_d8c9d58e,0,allrounder,0.5018,0.1564,0,0.0,sold,SRH,yes,30,30.0
+2026-0073,Vihaan Malhotra,U_44ebfa14,0,allrounder,0.5018,0.1564,0,0.0,sold,RCB,yes,30,30.0
+2026-0074,Sarthak Ranjan,P_d7cdefa9,0,allrounder,0.5256,0.1073,0,0.0,sold,KKR,yes,30,30.0
+2026-0075,Brijesh Sharma,P_133bbd61,0,bowler,0.5018,0.1564,0,0.0,sold,RR,yes,30,30.0
+2026-0076,Kanishk Chouhan,U_fb147103,0,allrounder,0.5018,0.1564,0,0.0,sold,RCB,yes,30,30.0
+2026-0077,Daksh Kamra,U_9dfe4b39,0,allrounder,0.5018,0.1564,0,0.0,sold,KKR,yes,30,30.0
+2026-0078,Devon Conway,P_df5a6881,1,batter,4.3368,0.9072,1,29.0,unsold,,yes,200,
+2026-0079,Jake Fraser-McGurk,P_9b6e1b3f,1,batter,6.7442,0.935,1,15.0,unsold,,yes,200,
+2026-0080,Gus Atkinson,U_a9982b9a,1,allrounder,3.8116,0.3013,0,0.0,unsold,,yes,200,
+2026-0081,Deepak Hooda,P_73ad96ed,0,allrounder,1.3199,0.4683,1,125.0,unsold,,yes,75,
+2026-0082,Wiaan Mulder,U_cc528d64,1,allrounder,1.8278,0.1759,0,0.0,unsold,,yes,100,
+2026-0083,Jonny Bairstow,P_abb83e27,1,batter,2.5324,0.274,1,52.0,unsold,,yes,100,
+2026-0084,KS Bharat,P_44a89551,0,batter,1.133,0.273,1,10.0,unsold,,yes,75,
+2026-0085,Rahmanullah Gurbaz,P_0bacade8,1,batter,3.3569,0.4522,1,18.0,unsold,,yes,150,
+2026-0086,Jamie Smith,U_98c2da94,1,unknown,3.8945,0.3483,0,0.0,unsold,,yes,200,
+2026-0087,Gerald Coetzee,P_3204c99f,1,allrounder,3.835,0.4095,1,14.0,unsold,,yes,200,
+2026-0088,Fazalhaq Farooqi,P_e9c7f0d0,1,bowler,2.0065,0.365,1,12.0,unsold,,yes,100,
+2026-0089,Spencer Johnson,P_83c3e8e3,1,bowler,2.6079,0.5144,1,9.0,unsold,,yes,150,
+2026-0090,Mujeeb Ur Rahman,P_7d92277a,1,bowler,2.9578,0.1988,1,20.0,unsold,,yes,200,
+2026-0091,Maheesh Theekshana,P_f24c6701,1,bowler,3.7931,0.9256,1,38.0,unsold,,yes,200,
+2026-0092,Mayank Agarwal,P_00ea847a,0,batter,1.3676,0.9297,1,130.0,unsold,,no (not called),75,
+2026-0093,Sediqullah Atal,P_3c28853f,1,batter,1.3942,0.4241,1,1.0,unsold,,yes,75,
+2026-0094,Ackeem Auguste,U_98d83ab8,1,unknown,1.4226,0.1713,0,0.0,unsold,,no (not called),75,
+2026-0095,Reeza Hendricks,U_20383a73,1,unknown,1.7956,0.1613,0,0.0,unsold,,no (not called),100,
+2026-0096,Tim Robinson,U_4b53d43b,1,unknown,1.4226,0.1713,0,0.0,unsold,,no (not called),75,
+2026-0097,Steve Smith,P_30a45b23,1,batter,2.879,0.36,1,103.0,unsold,,no (not called),200,
+2026-0098,Sean Abbott,P_1a2676c5,1,allrounder,3.0341,0.2601,1,3.0,unsold,,yes,200,
+2026-0099,Michael Bracewell,P_e38bce7a,1,allrounder,3.1126,0.4044,1,5.0,unsold,,yes,200,
+2026-0100,Daryl Mitchell,P_eade4650,1,allrounder,2.9749,0.3189,1,15.0,unsold,,yes,200,
+2026-0101,Daniel Sams,P_caf69bf7,1,allrounder,1.43,0.2542,1,16.0,unsold,,no (not called),100,
+2026-0102,Dasun Shanaka,U_8c9519cc,1,allrounder,1.3243,0.0679,0,0.0,unsold,,yes,75,
+2026-0103,Shai Hope,P_1fc6ef83,1,batter,3.6317,0.4018,1,9.0,unsold,,no (not called),200,
+2026-0104,Ben McDermott,U_6fad50b0,1,batter,1.3258,0.0679,0,0.0,unsold,,no (not called),75,
+2026-0105,Kusal Mendis,U_ec3a2087,1,batter,1.3647,0.1053,0,0.0,unsold,,no (not called),75,
+2026-0106,Kusal Perera,U_d07978eb,1,batter,1.7226,0.1103,0,0.0,unsold,,no (not called),100,
+2026-0107,Saqib Mahmood,U_699e8b30,1,unknown,2.8362,0.2405,0,0.0,unsold,,no (not called),150,
+2026-0108,William O'Rourke,P_cb9b8664,1,bowler,3.1714,0.6921,1,3.0,unsold,,no (not called),200,
+2026-0109,Chetan Sakariya,P_2cdce1be,0,bowler,1.2322,0.2621,1,20.0,unsold,,yes,75,
+2026-0110,Umesh Yadav,P_cc1e8c68,0,bowler,1.6981,0.5326,1,148.0,unsold,,no (not called),150,
+2026-0111,Qais Ahmad,U_8cc05a4c,1,allrounder,1.3488,0.0763,0,0.0,unsold,,no (not called),75,
+2026-0112,Rishad Hossain,U_3991568a,1,bowler,1.4132,0.1472,0,0.0,unsold,,no (not called),75,
+2026-0113,Waqar Salamkheil,U_ff42925d,1,bowler,1.8278,0.1759,0,0.0,unsold,,yes,100,
+2026-0114,Vijayakanth Viyaskanth,P_03a83c50,1,bowler,1.3,0.2746,1,3.0,unsold,,no (not called),75,
+2026-0115,Rehan Ahmed,U_94137149,1,unknown,1.4265,0.1452,0,0.0,unsold,,no (not called),75,
+2026-0116,Tom Curran,P_e86754b2,1,allrounder,2.8428,0.3882,1,13.0,unsold,,no (not called),200,
+2026-0117,Bevon Jacobs,U_7e1c4656,1,batter,1.3335,0.1439,0,0.0,unsold,,no (not called),75,
+2026-0118,Daniel Lawrence,U_29975c88,1,unknown,3.8945,0.3483,0,0.0,unsold,,yes,200,
+2026-0119,George Linde,P_e5437608,1,unknown,1.8718,0.2475,0,0.0,unsold,,no (not called),100,
+2026-0120,Gulbadin Naib,P_9f77963a,1,allrounder,1.5051,0.1356,1,2.0,unsold,,no (not called),100,
+2026-0121,William Sutherland,U_30d710ab,1,unknown,1.8718,0.2475,0,0.0,unsold,,yes,100,
+2026-0122,Beau Webster,U_8601d9d0,1,unknown,2.3446,0.2838,0,0.0,unsold,,no (not called),125,
+2026-0123,Taskin Ahmed,U_ac8e8305,1,bowler,1.3647,0.1053,0,0.0,unsold,,yes,75,
+2026-0124,Richard Gleeson,P_402f8494,1,bowler,1.3534,0.2798,1,3.0,unsold,,yes,75,
+2026-0125,Alzarri Joseph,P_b0946605,1,bowler,3.5698,0.2964,1,22.0,unsold,,yes,200,
+2026-0126,Shamar Joseph,P_97290faf,1,bowler,1.2277,0.1483,1,1.0,unsold,,no (not called),75,
+2026-0127,Riley Meredith,P_64775749,1,bowler,2.5134,0.2033,1,18.0,unsold,,yes,150,
+2026-0128,Jhye Richardson,P_1ee08e9a,1,bowler,2.4011,0.2728,1,4.0,unsold,,yes,150,
+2026-0129,Navdeep Saini,P_21d4e29b,0,bowler,1.1281,0.2174,1,32.0,unsold,,no (not called),75,
+2026-0130,Naveen-ul-Haq,P_c0c411cb,1,bowler,3.6275,0.4713,1,18.0,unsold,,no (not called),200,
+2026-0131,Muhammad Abbas,U_f3a7fe40,1,unknown,1.4226,0.1713,0,0.0,unsold,,no (not called),75,
+2026-0132,Charith Asalanka,U_74aa9f23,1,allrounder,1.8278,0.1759,0,0.0,unsold,,no (not called),100,
+2026-0133,Roston Chase,U_f5779aee,1,allrounder,2.1986,0.2232,0,0.0,unsold,,no (not called),120,
+2026-0134,Liam Dawson,U_ae5fae8a,1,unknown,3.839,0.3007,0,0.0,unsold,,no (not called),200,
+2026-0135,George Garton,U_3c7a6e5b,1,unknown,1.4132,0.1472,0,0.0,unsold,,no (not called),75,
+2026-0136,Kyle Mayers,P_73c18486,1,allrounder,2.0686,0.3045,1,13.0,unsold,,no (not called),125,
+2026-0137,Dwaine Pretorius,P_11614d87,1,allrounder,1.5011,0.2661,1,7.0,unsold,,no (not called),100,
+2026-0138,Nathan Smith,U_c1bed818,1,allrounder,1.4132,0.1472,0,0.0,unsold,,yes,75,
+2026-0139,Dunith Wellalage,U_008f205c,1,allrounder,1.3883,0.1397,0,0.0,unsold,,no (not called),75,
+2026-0140,Jason Behrendorff,P_4933f499,1,bowler,2.8913,0.2349,1,17.0,unsold,,no (not called),150,
+2026-0141,Tanzim Hasan Sakib,U_a96fef02,1,bowler,1.4132,0.1472,0,0.0,unsold,,no (not called),75,
+2026-0142,Matthew Potts,U_4deedf64,1,bowler,1.4132,0.1472,0,0.0,unsold,,no (not called),75,
+2026-0143,Nahid Rana,U_fab25322,1,bowler,1.4132,0.1472,0,0.0,unsold,,no (not called),75,
+2026-0144,Olly Stone,U_581d7635,1,bowler,2.2591,0.2311,0,0.0,unsold,,no (not called),120,
+2026-0145,Josh Tongue,U_dc999698,1,unknown,1.8718,0.2475,0,0.0,unsold,,no (not called),100,
+2026-0146,Sandeep Warrier,P_cdc6bdba,0,bowler,1.0699,0.1737,1,10.0,unsold,,no (not called),75,
+2026-0147,Wes Agar,U_b7e4f6be,1,unknown,1.3883,0.1397,0,0.0,unsold,,no (not called),75,
+2026-0148,Binura Fernando,U_b05b6376,1,unknown,1.4226,0.1713,0,0.0,unsold,,no (not called),75,
+2026-0149,Shoriful Islam,U_84f80e56,1,bowler,1.3883,0.1397,0,0.0,unsold,,no (not called),75,
+2026-0150,Josh Little,P_9061a703,1,bowler,1.3014,0.2046,1,11.0,unsold,,no (not called),75,
+2026-0151,Obed McCoy,P_529eb9e0,1,bowler,0.9925,0.1572,1,8.0,unsold,,no (not called),75,
+2026-0152,Billy Stanlake,P_6834d1f2,1,bowler,1.4155,0.1019,1,6.0,unsold,,no (not called),75,
+2026-0153,Aarya Desai,P_8053c798,0,batter,0.5281,0.1385,0,0.0,unsold,,yes,30,
+2026-0154,Yash Dhull,P_dd7e9b3b,0,batter,0.4722,0.1698,1,4.0,unsold,,yes,30,
+2026-0155,Abhinav Manohar,P_0890552f,0,batter,1.2137,0.8506,1,27.0,unsold,,yes,30,
+2026-0156,Anmolpreet Singh,P_1399b39c,0,batter,0.4198,0.1457,1,9.0,unsold,,yes,30,
+2026-0157,Atharva Taide,P_1ac746c8,0,batter,0.6461,0.4846,1,10.0,unsold,,yes,30,
+2026-0158,Abhinav Tejrana,U_ff188b93,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0159,Rajvardhan Hangargekar,P_c3c92b42,0,allrounder,0.6099,0.363,1,2.0,unsold,,yes,40,
+2026-0160,Tanush Kotian,P_5724e517,0,allrounder,0.5157,0.1357,1,1.0,unsold,,yes,30,
+2026-0161,Mahipal Lomror,P_da934ee8,0,allrounder,1.1378,0.569,1,40.0,unsold,,yes,50,
+2026-0162,Kamlesh Nagarkoti,P_b4f5c2d9,0,allrounder,0.4165,0.206,1,12.0,unsold,,yes,30,
+2026-0163,Vijay Shankar,P_0994d0ae,0,allrounder,0.7319,0.6941,1,78.0,unsold,,yes,30,
+2026-0164,Sanvir Singh,P_b0f2baf4,0,allrounder,0.4207,0.114,1,6.0,unsold,,yes,30,
+2026-0165,Eden Apple Tom,U_192d055b,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0166,Ruchit Ahir,P_a24c3894,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0167,Vansh Bedi,U_9fa2dbd2,0,batter,0.5268,0.1847,0,0.0,unsold,,yes,30,
+2026-0168,Tushar Raheja,U_26c9ebcc,0,batter,0.5232,0.1404,0,0.0,unsold,,yes,30,
+2026-0169,Raj Limbani,U_bd8af574,0,allrounder,0.5281,0.1385,0,0.0,unsold,,yes,30,
+2026-0170,Akash Madhwal,P_4bd09374,0,bowler,1.1668,0.7753,1,17.0,unsold,,yes,30,
+2026-0171,Simarjeet Singh,P_30df8c66,0,bowler,0.9325,0.5526,1,14.0,unsold,,yes,30,
+2026-0172,Karn Sharma,P_119678fd,0,bowler,0.7538,0.5059,1,90.0,unsold,,yes,30,
+2026-0173,Shivam Shukla,P_4de4c0e9,0,bowler,0.5232,0.1404,0,0.0,unsold,,yes,30,
+2026-0174,Kartikeya Singh,U_2c188b29,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0175,Wahidullah Zadran,U_27698023,1,unknown,0.5357,0.1375,0,0.0,unsold,,yes,30,
+2026-0176,Ankit Kumar,P_9765545f,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0177,Rohan Kunnummal,P_a6004ded,0,batter,0.5256,0.1073,0,0.0,unsold,,no (not called),30,
+2026-0178,Pukhraj Mann,P_4a9a8c3d,0,batter,0.5256,0.1073,0,0.0,unsold,,no (not called),30,
+2026-0179,Salman Nizar,P_47ff3985,0,batter,0.5257,0.135,0,0.0,unsold,,yes,30,
+2026-0180,Manan Vohra,P_c03e2850,0,batter,0.4051,0.1904,1,56.0,unsold,,yes,30,
+2026-0181,Yuvraj Chaudhary,P_1730e08e,0,allrounder,0.5243,0.1607,0,0.0,unsold,,no (not called),30,
+2026-0182,Darshan Nalkande,P_cd8d2859,0,allrounder,0.4019,0.3526,1,6.0,unsold,,no (not called),30,
+2026-0183,Sairaj Patil,P_79b35258,0,allrounder,0.5256,0.1073,0,0.0,unsold,,no (not called),30,
+2026-0184,Suyash Prabhudessai,P_9385de2e,0,allrounder,0.4247,0.2056,1,11.0,unsold,,no (not called),30,
+2026-0185,Harsh Tyagi,P_4a15018a,0,allrounder,0.5125,0.0995,0,0.0,unsold,,no (not called),30,
+2026-0186,Ricky Bhui,P_b63e358a,0,batter,0.4896,0.1059,1,4.0,unsold,,no (not called),30,
+2026-0187,Rahul Buddhi,P_70a9b353,0,allrounder,0.5198,0.1373,0,0.0,unsold,,no (not called),30,
+2026-0188,Saurav Chauhan,P_9e7225b0,0,batter,0.4395,0.1114,1,3.0,unsold,,no (not called),30,
+2026-0189,Yashvardhan Dalal,U_e8620e39,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0190,Abhishek Pathak,U_6cecb7f1,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0191,Kunal Rathore,P_e3851766,0,unknown,0.674,0.3246,1,1.0,unsold,,no (not called),30,
+2026-0192,KM Asif,P_798cc28e,0,bowler,0.4395,0.1373,1,7.0,unsold,,yes,40,
+2026-0193,Vidwath Kaverappa,P_d4d929b0,0,bowler,0.5366,0.204,1,1.0,unsold,,no (not called),30,
+2026-0194,Vijay Kumar,U_daa50647,0,bowler,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0195,Vidyadhar Patil,P_30fc60b5,0,bowler,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0196,Satyanarayana Raju,U_4f372122,0,bowler,0.5171,0.1791,0,0.0,unsold,,no (not called),30,
+2026-0197,Shubham Agrawal,U_309e557e,0,unknown,0.6908,0.0995,0,0.0,unsold,,no (not called),40,
+2026-0198,Murugan Ashwin,P_e2db2409,0,bowler,0.3223,0.1105,1,44.0,unsold,,yes,30,
+2026-0199,Tejas Baroka,P_c28e9f12,0,bowler,0.469,0.0644,1,1.0,unsold,,yes,30,
+2026-0200,KC Cariappa,P_edb3d4f8,0,allrounder,0.3441,0.0815,1,11.0,unsold,,yes,30,
+2026-0201,Kartik Chadha,U_26e6edf3,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0202,Mohit Rathee,P_9a5f2863,0,bowler,0.5244,0.1837,1,1.0,unsold,,yes,30,
+2026-0203,Himanshu Sharma,P_52294a79,0,bowler,0.4747,0.143,1,2.0,unsold,,no (not called),30,
+2026-0204,Yeswanth Bailapudi,U_276ea34b,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0205,Kunal Chandela,P_d38c03d4,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0206,Ayush Doseja,U_04e87539,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0207,Qamran Iqbal,P_6375ef6a,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0208,M Dheeraj Kumar,P_ca81c65c,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0209,Bhanu Pania,P_af863475,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0210,Arsh Kabin Ranga,U_e678b318,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0211,Adarsh Singh,U_85baef03,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0212,Manoj Bhandage,P_e96801ea,0,allrounder,0.6865,0.3545,1,1.0,unsold,,no (not called),30,
+2026-0213,Mayank Dagar,P_a457cfb5,0,allrounder,0.4472,0.1691,1,8.0,unsold,,yes,30,
+2026-0214,Raghav Goyal,P_266849c1,0,bowler,0.5195,0.2323,1,1.0,unsold,,no (not called),30,
+2026-0215,Manvanth Kumar,U_cfa134d2,0,allrounder,0.5211,0.1771,0,0.0,unsold,,no (not called),30,
+2026-0216,Abid Mushtaq,P_b10e8c85,0,allrounder,0.5196,0.1091,0,0.0,unsold,,no (not called),30,
+2026-0217,Jalaj Saxena,P_249abedf,0,allrounder,0.539,0.0978,1,1.0,unsold,,no (not called),40,
+2026-0218,Atit Sheth,P_4312e8f9,0,allrounder,0.4979,0.0753,0,0.0,unsold,,no (not called),30,
+2026-0219,Hrithik Shokeen,P_0c9652b0,0,allrounder,0.4149,0.1923,1,13.0,unsold,,no (not called),30,
+2026-0220,Jagadeesha Suchith,P_4125d931,0,bowler,0.3355,0.1627,1,22.0,unsold,,no (not called),30,
+2026-0221,Tanay Thyagarajan,P_f1809c03,0,allrounder,0.5067,0.1012,0,0.0,unsold,,yes,30,
+2026-0222,Joe Clarke,U_4973087f,1,unknown,0.944,0.1426,0,0.0,unsold,,no (not called),50,
+2026-0223,Connor Esterhuizen,U_1c93d3e6,1,unknown,0.5378,0.1239,0,0.0,unsold,,yes,30,
+2026-0224,Guruswamy Ajitesh,P_09a341f9,0,batter,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0225,Siddharth Joon,U_04fe5b3f,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0226,Tom Moores,U_c741c80d,1,unknown,0.7221,0.1376,0,0.0,unsold,,no (not called),40,
+2026-0227,Bipin Saurabh,P_4cb5e3d1,0,batter,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0228,Vishnu Solanki,P_2e802011,0,batter,0.4979,0.0753,0,0.0,unsold,,no (not called),30,
+2026-0229,Hardik Tamore,P_3082eac3,0,batter,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0230,Sayan Ghosh,P_d4b8ea98,0,bowler,0.5196,0.1091,0,0.0,unsold,,no (not called),30,
+2026-0231,Money Grewal,U_a3ffc014,0,bowler,0.5281,0.1385,0,0.0,unsold,,yes,30,
+2026-0232,Arpit Guleria,U_2fe7cf5c,0,bowler,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0233,Sunil Kumar,U_2d3980ab,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0234,Tristan Luus,U_0c32a6c6,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0235,Divesh Sharma,U_1a668951,0,bowler,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0236,Abhilash Shetty,U_4e43292b,0,bowler,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0237,Irfan Umair,U_b49ee378,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0238,Kuldip Yadav,U_1e001a15,0,bowler,0.5025,0.0804,0,0.0,unsold,,no (not called),30,
+2026-0239,Manan Bhardwaj,U_c9c920fd,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0240,Shreyas Chavan,U_e570aaa3,0,bowler,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0241,Parikshit Dhanak,U_96b6126e,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0242,Chintal Gandhi,U_cce08293,0,bowler,0.5256,0.1073,0,0.0,unsold,,yes,30,
+2026-0243,Dharmendrasinh Jadeja,P_d330f9b9,0,unknown,0.5256,0.1073,0,0.0,unsold,,no (not called),30,
+2026-0244,Saumy Pandey,U_20602445,0,bowler,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0245,Jhathavedh Subramanyan,U_0a0c4fdf,0,bowler,0.5221,0.1408,0,0.0,unsold,,no (not called),30,
+2026-0246,Sachin Dhas,U_2c5cc4f3,0,batter,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0247,Miles Hammond,U_14f72331,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0248,Ahammed Imran,U_88c1cbba,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0249,Vishvarajsinh Jadeja,U_6ac846bc,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0250,Ayaz Khan,U_6c7e3855,0,batter,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0251,Daniel Lategan,U_09b11a30,1,unknown,0.5357,0.1375,0,0.0,unsold,,yes,30,
+2026-0252,Siddhant Rana,U_c5604a93,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0253,Aaron Varghese,U_596c89d8,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0254,Abdul Basith,P_cc777ffa,0,allrounder,0.4774,0.1537,1,1.0,unsold,,no (not called),30,
+2026-0255,Karan Lal,P_72147266,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0256,Shams Mulani,P_9d704f6f,0,allrounder,0.5079,0.0867,1,2.0,unsold,,no (not called),30,
+2026-0257,Ripal Patel,P_60500956,0,allrounder,0.4344,0.1597,1,9.0,unsold,,no (not called),30,
+2026-0258,Prince Rai,U_79ee20b7,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0259,Vivrant Sharma,P_1b7b0fa7,0,allrounder,0.4329,0.1636,1,3.0,unsold,,no (not called),30,
+2026-0260,Utkarsh Singh,P_b2a55ac1,0,allrounder,0.5007,0.0736,0,0.0,unsold,,yes,30,
+2026-0261,Ayush Vartak,U_bd88ab90,0,allrounder,0.5232,0.1404,0,0.0,unsold,,yes,30,
+2026-0262,Sanjay Yadav,U_7c0ebaa3,0,allrounder,0.5067,0.1012,0,0.0,unsold,,no (not called),30,
+2026-0263,Sayed Irfan Aftab,U_002921c6,0,bowler,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0264,Esakkimuthu Ayyakutti,U_bee4d8d9,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0265,Pankaj Jaswal,P_3bc10d5b,0,bowler,0.5065,0.0724,0,0.0,unsold,,no (not called),30,
+2026-0266,Kulwant Khejroliya,P_fa2f1dde,0,bowler,0.409,0.2105,1,8.0,unsold,,no (not called),30,
+2026-0267,Ravi Kumar,U_ed63b85f,0,bowler,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0268,Rajan Kumar,U_75c5ad78,0,bowler,0.5221,0.1408,0,0.0,unsold,,no (not called),30,
+2026-0269,Safvan Patel,U_81e7fd65,0,unknown,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0270,Ishan Porel,P_fdf7491e,0,bowler,0.4105,0.0955,1,1.0,unsold,,no (not called),30,
+2026-0271,Purav Agarwal,U_4beb43b4,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0272,Jikku Bright,U_d4f872bf,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0273,Yash Dicholkar,U_6932a485,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0274,Arab Gul,U_a5d31914,1,unknown,0.7221,0.1376,0,0.0,unsold,,no (not called),40,
+2026-0275,Rakibul Hasan,U_11cc14c4,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0276,Traveen Mathew,U_203ad6e2,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0277,Naman Pushpak,U_474110d1,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0278,Izaz Sawariya,U_ef02eb0c,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0279,Roshan Wagshare,U_7b1a581f,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0280,RS Ambrish,U_b7fd2581,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0281,Nikhil Chaudhary,P_1f84183a,0,unknown,0.7052,0.1404,0,0.0,unsold,,no (not called),40,
+2026-0282,Macneil Noronha,U_1b08d869,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0283,Rajkumar,U_c2231996,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0284,Ninad Rathva,P_8f607eea,0,allrounder,0.5125,0.0995,0,0.0,unsold,,no (not called),30,
+2026-0285,Sunny Sandhu,U_b8a5ad8d,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0286,Shivalik Sharma,P_0ebaa16a,0,allrounder,0.5221,0.1408,0,0.0,unsold,,no (not called),30,
+2026-0287,Siddharth Yadav,U_823c90b1,0,unknown,0.5232,0.1404,0,0.0,unsold,,yes,30,
+2026-0288,R Sonu Yadav,U_e87693d1,0,unknown,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0289,Waseem Khanday,U_023b7261,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0290,Atif Mushtaq,U_b2733b5d,0,bowler,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0291,Atal Rai,U_3eb0712d,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0292,Rakshann Readdi,U_8202946f,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0293,Manish Reddy,U_2552a304,0,bowler,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0294,Nishanth Saranu,U_9b9e4e90,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0295,Deependra Singh,U_b6838cf9,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0296,Rajat Verma,U_27fb1f7d,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0297,Rohit Yadav,U_2faaa4c6,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0298,Emanjot Chahal,U_e364217e,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0299,Shubhang Hegde,P_4fc7fc34,0,allrounder,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0300,Bal Krishna,P_35dee2d1,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0301,Khilan Patel,U_d593e3b8,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0302,Delano Potgieter,U_7275852d,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0303,Hardik Raj,U_04a6c120,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0304,Parth Rekhade,P_17196bf7,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0305,Tian van Vuuren,U_2cd9dd81,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0306,Shreevatsha Acharya,U_8b7730d9,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0307,Sadek Hussain,U_b407b36b,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0308,Shubham Kapse,U_1dbd390e,0,bowler,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0309,Aaqib Khan,P_d290c5b5,0,bowler,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0310,Sabir Khan,U_42b3049b,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0311,Bayanda Majola,U_4340a9a2,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0312,Srihari Nair,U_c14e95f9,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0313,Aman Shekhawat,U_77449657,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0314,Himanshu Bisht,P_24d163d7,0,unknown,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0315,Shreyan Chakraborty,U_196385fa,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0316,Mayank Gusain,U_c910c4f0,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0317,Akash Pugazhanthi,U_24045747,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0318,Abhimanyusingh Rajput,P_c1d3515b,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0319,Shubham Rana,U_32280c43,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0320,Arpit Rana,U_3c0843de,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0321,Maramreddy Reddy,U_e1e8002b,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0322,Sagar Solanki,P_ce2fa609,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0323,Aryaman Singh Dhaliwal,U_d1b5eb1b,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0324,Vishal Mandwal,U_f5e81611,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0325,Arfaz Mohammad,U_e3cbd2d5,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0326,Hemang Patel,P_59c8c5b5,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0327,Mridul Surroch,U_6851c621,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0328,Anuj Thakral,U_f45a40fa,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0329,Parth Vats,U_7456c193,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0330,Lalit Yadav,P_ad427b5c,0,allrounder,0.4169,0.1074,1,27.0,unsold,,no (not called),30,
+2026-0331,Nitin Sai Yadav,U_8a12fa52,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0332,Krish Bhagat,P_e48a4814,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0333,Prerit Dutta,P_0fdb1546,0,allrounder,0.5257,0.135,0,0.0,unsold,,no (not called),30,
+2026-0334,Nasir Lone,U_5b5380cf,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0335,Ishan Mulchandani,U_966e51da,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0336,Akhil Scaria,U_73f17343,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0337,Muhammed Sharafuddeen,U_b50eaddb,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0338,K Ajay Singh,U_264138a7,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0339,Ritik Tada,U_97f6aac6,0,unknown,0.5018,0.1564,0,0.0,unsold,,yes,30,
+2026-0340,Luckyrajsinh Vaghela,U_bd1238e8,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0341,Mohamed Ali,U_c674a725,0,allrounder,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0342,Madhav Bajaj,U_b8fa9823,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0343,Akshu Bajwa,U_76f50389,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0344,Varun Raj Singh Bisht,U_fdf198e8,0,unknown,0.5018,0.1564,0,0.0,unsold,,no (not called),30,
+2026-0345,Rishabh Chauhan,U_b153d92a,0,unknown,0.5232,0.1404,0,0.0,unsold,,no (not called),30,
+2026-0346,Dian Forrester,U_038bf74d,1,unknown,0.5357,0.1375,0,0.0,unsold,,no (not called),30,
+2026-0347,Dhurmil Matkar,U_73cf703c,0,unknown,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0348,Shiva Singh,P_3b63b5cc,0,allrounder,0.5256,0.1073,0,0.0,unsold,,no (not called),30,
+2026-0349,Parikshit Valsangkar,P_84ba2fbc,0,unknown,0.5281,0.1385,0,0.0,unsold,,no (not called),30,
+2026-0350,Mani Sankar Mura Singh,U_5836ce45,0,unknown,0.5281,0.1385,0,0.0,unsold,,yes,30,
+2026-0351,Chama Milind,P_7b5b6311,0,unknown,0.4998,0.0971,0,0.0,unsold,,yes,30,
+2026-0352,Swastik Chikara,U_3f2ac5f5,0,batter,0.5171,0.1791,0,0.0,unsold,,yes,30,

@@ -1,0 +1,25 @@
+person_id,auction_name,decision,reason
+271f83cd,Suryakumar Yadav,keep,Cricsheet SA Yadav
+271f83cd,Sanjay Yadav,reject,different person
+271f83cd,Sonu Yadav,reject,different person
+2e171977,Akshar Patel,keep,spelling variant of Axar Patel
+2e171977,Axar Patel,keep,Cricsheet AR Patel
+2e171977,Ansh Patel,reject,different person
+41eb4a4f,Ranganath Vinay Kumar,keep,Cricsheet R Vinay Kumar
+41eb4a4f,Ramesh Kumar,reject,different person
+41eb4a4f,Rajan Kumar,reject,different person
+759ac88f,Mohit Sharma,keep,Cricsheet MM Sharma
+759ac88f,Manan Sharma,reject,different person
+cc1e8c68,Umesh Yadav,keep,
+cc1e8c68,Upendra Yadav,reject,different person
+f088b960,Sarfaraz Khan,keep,Cricsheet SN Khan
+f088b960,Shahrukh Khan,reject,different person
+8d2c70ad,Kuldeep Yadav,keep,
+8d2c70ad,Kuldip Yadav,reject,different person
+7ba6ef29,Mani Sankar Mura Singh,reject,ambiguous - low-confidence link to three people
+7ba6ef29,Mrinank Singh,reject,ambiguous - low-confidence link to three people
+7ba6ef29,Manit Singh,reject,ambiguous - low-confidence link to three people
+fe608a7e,Kaushal Singh,reject,ambiguous - low-confidence link to two people
+fe608a7e,Kanwar Singh,reject,ambiguous - low-confidence link to two people
+9418198b,Prab Simran Singh,keep,spelling variant
+9418198b,Prabhsimran Singh,keep,spelling variant

@@ -1,0 +1,106 @@
+{
+  "_comment": "Per-season auction format. Catalogue order (set number, set code, list number), the opening set order, and the later nomination rounds are separate fields. Opening orders are presets taken from the published 2025 mega and 2026 mini lists; they are opening sequences, not full schedules, and are not assumed to hold for other years. Number of accelerated rounds, nominations per team and fill floors are configuration choices, not published rules.",
+  "presets": {
+    "mega_2025_opening": [
+      "M1",
+      "M2",
+      "BA1",
+      "AL1",
+      "WK1",
+      "FA1",
+      "SP1",
+      "UBA1",
+      "UAL1",
+      "UWK1",
+      "UFA1",
+      "USP1",
+      "BA2",
+      "AL2",
+      "WK2",
+      "FA2",
+      "SP2",
+      "UBA2",
+      "UAL2",
+      "UWK2",
+      "UFA2",
+      "USP2"
+    ],
+    "mini_2026_opening": [
+      "BA1",
+      "AL1",
+      "WK1",
+      "FA1",
+      "SP1",
+      "UBA1",
+      "UAL1",
+      "UWK1",
+      "UFA1",
+      "USP1"
+    ]
+  },
+  "seasons": {
+    "2026": {
+      "type": "mini",
+      "preset": "mini_2026_opening",
+      "catalogue": "catalogue/ipl2026_catalogue.csv",
+      "main_phase": {
+        "set_order": "preset",
+        "then": "none",
+        "within_set": "shuffle"
+      },
+      "rounds": [
+        {
+          "name": "accelerated-1",
+          "source": "remaining_and_unsold",
+          "per_team": 12,
+          "fill_floor": false
+        },
+        {
+          "name": "accelerated-2",
+          "source": "remaining_and_unsold",
+          "per_team": 8,
+          "fill_floor": true
+        },
+        {
+          "name": "accelerated-3",
+          "source": "remaining_and_unsold",
+          "per_team": 8,
+          "fill_floor": true
+        },
+        {
+          "name": "recall-1",
+          "source": "unsold",
+          "per_team": 6,
+          "fill_floor": true
+        }
+      ],
+      "real_2026_note": "In the real auction all players of sets 1-10 were called; from set 11 on only some were (accelerated rounds). 156 of 352 players were called."
+    },
+    "2025": {
+      "type": "mega",
+      "preset": "mega_2025_opening",
+      "catalogue": null,
+      "main_phase": {
+        "set_order": "preset",
+        "then": "catalogue_set_number",
+        "within_set": "shuffle"
+      },
+      "rounds": [
+        {
+          "name": "accelerated-1",
+          "source": "remaining_and_unsold",
+          "per_team": 15,
+          "fill_floor": false
+        },
+        {
+          "name": "accelerated-2",
+          "source": "remaining_and_unsold",
+          "per_team": 10,
+          "fill_floor": true
+        }
+      ],
+      "playable": false,
+      "note": "Preset only. The 2025 catalogue (set membership, list numbers) has not been imported, so this season cannot be played yet."
+    }
+  }
+}

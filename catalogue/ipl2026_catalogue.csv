@@ -1,0 +1,363 @@
+list_no,set_no,set_code,first,last,country,specialism,bat,bowl_style,bowl_type,reserve_lakh,entry_id,in_final_pool
+1,1,BA1,Devon,Conway,New Zealand,batter,LHB,,,200,2026-0078,yes
+2,1,BA1,Jake,Fraser-McGurk,Australia,batter,RHB,,,200,2026-0079,yes
+3,1,BA1,Cameron,Green,Australia,batter,RHB,RIGHT ARM Fast,pace,200,2026-0001,yes
+4,1,BA1,Sarfaraz,Khan,India,batter,RHB,RIGHT ARM Leg Spin,spin,75,2026-0043,yes
+5,1,BA1,David,Miller,South Africa,batter,LHB,,,200,2026-0022,yes
+6,1,BA1,Prithvi,Shaw,India,batter,RHB,,,75,2026-0044,yes
+7,2,AL1,Gus,Atkinson,England,all-rounder,RHB,RIGHT ARM Fast,pace,200,2026-0080,yes
+8,2,AL1,Wanindu,Hasaranga,Sri Lanka,all-rounder,RHB,RIGHT ARM Leg Spin,spin,200,2026-0023,yes
+9,2,AL1,Deepak,Hooda,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,75,2026-0081,yes
+10,2,AL1,Venkatesh,Iyer,India,all-rounder,LHB,RIGHT ARM Medium,pace,200,2026-0010,yes
+11,2,AL1,Liam,Livingstone,England,all-rounder,RHB,RIGHT ARM Leg Spin,spin,200,2026-0005,yes
+12,2,AL1,Wiaan,Mulder,South Africa,all-rounder,RHB,RIGHT ARM Fast Medium,pace,100,2026-0082,yes
+13,2,AL1,Rachin,Ravindra,New Zealand,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,200,2026-0024,yes
+14,3,WK1,Finn,Allen,New Zealand,wicketkeeper,RHB,,,200,2026-0025,yes
+15,3,WK1,Jonny,Bairstow,England,wicketkeeper,RHB,,,100,2026-0083,yes
+16,3,WK1,K.S.,Bharat,India,wicketkeeper,RHB,,,75,2026-0084,yes
+17,3,WK1,Quinton,De Kock,South Africa,wicketkeeper,LHB,,,100,2026-0037,yes
+18,3,WK1,Ben,Duckett,England,wicketkeeper,LHB,,,200,2026-0026,yes
+19,3,WK1,Rahmanullah,Gurbaz,Afghanistan,wicketkeeper,RHB,,,150,2026-0085,yes
+20,3,WK1,Jamie,Smith,England,wicketkeeper,RHB,,,200,2026-0086,yes
+21,4,FA1,Gerald,Coetzee,South Africa,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0087,yes
+22,4,FA1,Akash,Deep,India,bowler,RHB,RIGHT ARM Fast,pace,100,2026-0038,yes
+23,4,FA1,Jacob,Duffy,New Zealand,bowler,RHB,RIGHT ARM Fast Medium,pace,200,2026-0027,yes
+24,4,FA1,Fazalhaq,Farooqi,Afghanistan,bowler,RHB,LEFT ARM Fast Medium,pace,100,2026-0088,yes
+25,4,FA1,Matt,Henry,New Zealand,bowler,RHB,RIGHT ARM Fast Medium,pace,200,2026-0028,yes
+26,4,FA1,Spencer,Johnson,Australia,bowler,LHB,LEFT ARM Fast,pace,150,2026-0089,yes
+27,4,FA1,Shivam,Mavi,India,bowler,RHB,RIGHT ARM Fast Medium,pace,75,2026-0045,yes
+28,4,FA1,Anrich,Nortje,South Africa,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0029,yes
+29,4,FA1,Matheesha,Pathirana,Sri Lanka,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0002,yes
+30,5,SP1,Ravi,Bishnoi,India,bowler,RHB,RIGHT ARM Leg Spin,spin,200,2026-0009,yes
+31,5,SP1,Rahul,Chahar,India,bowler,RHB,RIGHT ARM Leg Spin,spin,100,2026-0012,yes
+32,5,SP1,Akeal,Hosein,West Indies,bowler,LHB,LEFT ARM Slow Orthodox,spin,200,2026-0030,yes
+33,5,SP1,Mujeeb,Rahman,Afghanistan,bowler,RHB,RIGHT ARM Off Spin,spin,200,2026-0090,yes
+34,5,SP1,Maheesh,Theekshana,Sri Lanka,bowler,RHB,RIGHT ARM Off Spin,spin,200,2026-0091,yes
+35,6,UBA1,Aarya,Desai,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0153,yes
+36,6,UBA1,Yash,Dhull,India,batter,RHB,RIGHT ARM Leg Spin,spin,30,2026-0154,yes
+37,6,UBA1,Abhinav,Manohar,India,batter,RHB,RIGHT ARM Leg Spin,spin,30,2026-0155,yes
+38,6,UBA1,Anmolpreet,Singh,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0156,yes
+39,6,UBA1,Atharva,Taide,India,batter,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0157,yes
+40,6,UBA1,Abhinav,Tejrana,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0158,yes
+41,7,UAL1,Auqib,Dar,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0008,yes
+42,7,UAL1,Rajvardhan,Hangargekar,India,all-rounder,RHB,RIGHT ARM Fast,pace,40,2026-0159,yes
+43,7,UAL1,Tanush,Kotian,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0160,yes
+44,7,UAL1,Shivang,Kumar,India,all-rounder,RHB,LEFT ARM Slow Unorthodox,spin,30,2026-0052,yes
+45,7,UAL1,Mahipal,Lomror,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,50,2026-0161,yes
+46,7,UAL1,Kamlesh,Nagarkoti,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0162,yes
+47,7,UAL1,Vijay,Shankar,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0163,yes
+48,7,UAL1,Sanvir,Singh,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0164,yes
+49,7,UAL1,Edhen,Tom,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0165,yes
+50,7,UAL1,Prashant,Veer,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0003,yes
+51,8,UWK1,Ruchit,Ahir,India,wicketkeeper,RHB,,,30,2026-0166,yes
+52,8,UWK1,Vansh,Bedi,India,wicketkeeper,RHB,,,30,2026-0167,yes
+53,8,UWK1,Mukul,Choudhary,India,wicketkeeper,RHB,,,30,2026-0019,yes
+54,8,UWK1,Tushar,Raheja,India,wicketkeeper,LHB,,,30,2026-0168,yes
+55,8,UWK1,Kartik,Sharma,India,wicketkeeper,RHB,,,30,2026-0004,yes
+56,8,UWK1,Tejasvi,Singh,India,wicketkeeper,RHB,RIGHT ARM Off Spin,spin,30,2026-0016,yes
+57,9,UFA1,Raj,Limbani,India,bowler,LHB,RIGHT ARM Fast Medium,pace,30,2026-0169,yes
+58,9,UFA1,Akash,Madhwal,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0170,yes
+59,9,UFA1,Sushant,Mishra,India,bowler,LHB,LEFT ARM Fast,pace,30,2026-0041,yes
+60,9,UFA1,Ashok,Sharma,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0042,yes
+61,9,UFA1,Simarjeet,Singh,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0171,yes
+62,9,UFA1,Naman,Tiwari,India,bowler,LHB,LEFT ARM Fast,pace,30,2026-0039,yes
+63,9,UFA1,Kartik,Tyagi,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0053,yes
+64,10,USP1,Yash Raj,Punja,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0054,yes
+65,10,USP1,Vignesh,Puthur,India,bowler,RHB,LEFT ARM Slow Unorthodox,spin,30,2026-0055,yes
+66,10,USP1,Karn,Sharma,India,bowler,LHB,RIGHT ARM Leg Spin,spin,50,2026-0172,yes
+67,10,USP1,Shivam,Shukla,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0173,yes
+68,10,USP1,Kumar Kartikeya,Singh,India,bowler,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0174,yes
+69,10,USP1,Prashant,Solanki,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0056,yes
+70,10,USP1,Wahidullah,Zadran,Afghanistan,bowler,RHB,RIGHT ARM Off Spin,spin,30,2026-0175,yes
+71,11,BA2,Mayank,Agarawal,India,batter,RHB,RIGHT ARM Off Spin,spin,75,2026-0092,yes
+72,11,BA2,Sediqullah,Atal,Afghanistan,batter,LHB,,,75,2026-0093,yes
+73,11,BA2,Ackeem,Auguste,West Indies,batter,LHB,RIGHT ARM Leg Spin,spin,75,2026-0094,yes
+74,11,BA2,Reeza,Hendricks,South Africa,batter,RHB,RIGHT ARM Off Spin,spin,100,2026-0095,yes
+75,11,BA2,Pathum,Nissanka,Sri Lanka,batter,RHB,,,75,2026-0015,yes
+76,11,BA2,Tim,Robinson,New Zealand,batter,RHB,RIGHT ARM Medium,pace,75,2026-0096,yes
+77,11,BA2,Steve,Smith,Australia,batter,RHB,,,200,2026-0097,yes
+78,11,BA2,Rahul,Tripathi,India,batter,RHB,RIGHT ARM Medium,pace,75,2026-0046,yes
+79,12,AL2,Sean,Abbott,Australia,all-rounder,RHB,RIGHT ARM Fast Medium,pace,200,2026-0098,yes
+80,12,AL2,Michael,Bracewell,New Zealand,all-rounder,LHB,RIGHT ARM Off Spin,spin,200,2026-0099,yes
+81,12,AL2,Ben,Dwarshuis,Australia,all-rounder,LHB,LEFT ARM Fast Medium,pace,100,2026-0014,yes
+82,12,AL2,Zak,Foulkes,New Zealand,all-rounder,RHB,RIGHT ARM Fast Medium,pace,75,2026-0047,yes
+83,12,AL2,Jason,Holder,West Indies,all-rounder,RHB,RIGHT ARM Fast,pace,200,2026-0011,yes
+84,12,AL2,Daryl,Mitchell,New Zealand,all-rounder,RHB,RIGHT ARM Medium,pace,200,2026-0100,yes
+85,12,AL2,Daniel,Sams,Australia,all-rounder,RHB,LEFT ARM Fast Medium,pace,100,2026-0101,yes
+86,12,AL2,Dasun,Shanaka,Sri Lanka,all-rounder,RHB,RIGHT ARM Fast,pace,75,2026-0102,yes
+87,12,AL2,Matthew,Short,Australia,all-rounder,RHB,RIGHT ARM Off Spin,spin,150,2026-0034,yes
+88,13,WK2,Tom,Banton,England,wicketkeeper,RHB,,,200,2026-0031,yes
+89,13,WK2,Jordan,Cox,England,wicketkeeper,RHB,,,75,2026-0048,yes
+90,13,WK2,Shai,Hope,West Indies,wicketkeeper,RHB,,,200,2026-0103,yes
+91,13,WK2,Josh,Inglis,Australia,wicketkeeper,RHB,,,200,2026-0007,yes
+92,13,WK2,Benjamin,McDermott,Australia,wicketkeeper,RHB,,,75,2026-0104,yes
+93,13,WK2,Kusal,Mendis,Sri Lanka,wicketkeeper,RHB,,,75,2026-0105,yes
+94,13,WK2,Kusal,Perera,Sri Lanka,wicketkeeper,LHB,,,100,2026-0106,yes
+95,13,WK2,Tim,Seifert,New Zealand,wicketkeeper,RHB,,,150,2026-0035,yes
+96,14,FA2,Kyle,Jamieson,New Zealand,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0032,yes
+97,14,FA2,Saqib,Mahmood,England,bowler,RHB,RIGHT ARM Fast,pace,150,2026-0107,yes
+98,14,FA2,Adam,Milne,New Zealand,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0020,yes
+99,14,FA2,Lungisani,Ngidi,South Africa,bowler,RHB,RIGHT ARM Fast Medium,pace,200,2026-0033,yes
+100,14,FA2,William,Orourke,New Zealand,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0108,yes
+101,14,FA2,Mustafizur,Rahman,Bangladesh,bowler,LHB,LEFT ARM Fast Medium,pace,200,2026-0006,yes
+102,14,FA2,Chetan,Sakariya,India,bowler,LHB,LEFT ARM Medium,pace,75,2026-0109,yes
+103,14,FA2,Kuldeep,Sen,India,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0049,yes
+104,14,FA2,Umesh,Yadav,India,bowler,RHB,RIGHT ARM Fast Medium,pace,150,2026-0110,yes
+105,15,SP2,Qais,Ahmad,Afghanistan,bowler,RHB,RIGHT ARM Leg Spin,spin,75,2026-0111,yes
+106,15,SP2,Rishad,Hossain,Bangladesh,bowler,RHB,RIGHT ARM Leg Spin,spin,75,2026-0112,yes
+107,15,SP2,Mohammad Waqar,Salamkheil,Afghanistan,bowler,RHB,LEFT ARM Slow Unorthodox,spin,100,2026-0113,yes
+108,15,SP2,Viyaskanth,Vijayakanth,Sri Lanka,bowler,RHB,RIGHT ARM Leg Spin,spin,75,,no (not in final shortlist)
+109,16,UBA2,Ankit,Kumar,India,batter,LHB,,,30,2026-0176,yes
+110,16,UBA2,Rohan,Kunnummal,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0177,yes
+111,16,UBA2,Danish,Malewar,India,batter,RHB,RIGHT ARM Leg Spin,spin,30,2026-0057,yes
+112,16,UBA2,Pukhraj,Mann,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0178,yes
+113,16,UBA2,Salman,Nizar,India,batter,LHB,,,30,2026-0179,yes
+114,16,UBA2,Aman Rao,Perala,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0058,yes
+115,16,UBA2,Akshat,Raghuwanshi,India,batter,RHB,,,30,2026-0021,yes
+116,16,UBA2,Manan,Vohra,India,batter,RHB,,,30,2026-0180,yes
+117,17,UAL2,Yuvraj,Chaudhary,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0181,yes
+118,17,UAL2,Satvik,Deswal,India,all-rounder,RHB,LEFT ARM Slow Unorthodox,spin,30,2026-0059,yes
+119,17,UAL2,Aman,Khan,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0051,yes
+120,17,UAL2,Darshan,Nalkande,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0182,yes
+121,17,UAL2,Vicky,Ostwal,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0060,yes
+122,17,UAL2,Sairaj,Patil,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0183,yes
+123,17,UAL2,Suyash,Prabhudessai,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0184,yes
+124,17,UAL2,Mayank,Rawat,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0061,yes
+125,17,UAL2,Harsh,Tyagi,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0185,yes
+126,17,UAL2,Mangesh,Yadav,India,all-rounder,LHB,LEFT ARM Fast,pace,30,2026-0013,yes
+127,18,UWK2,Salil,Arora,India,wicketkeeper,RHB,,,30,2026-0036,yes
+128,18,UWK2,Ricky,Bhui,India,wicketkeeper,RHB,,,30,2026-0186,yes
+129,18,UWK2,Rahul,Buddhi,India,wicketkeeper,LHB,RIGHT ARM Leg Spin,spin,30,2026-0187,yes
+130,18,UWK2,Saurav,Chuahan,India,wicketkeeper,LHB,RIGHT ARM Off Spin,spin,30,2026-0188,yes
+131,18,UWK2,Yashvardhan,Dalal,India,wicketkeeper,RHB,,,30,2026-0189,yes
+132,18,UWK2,Abhishek,Pathak,India,wicketkeeper,RHB,,,30,2026-0190,yes
+133,18,UWK2,Kunal,Rathore,India,wicketkeeper,LHB,,,30,2026-0191,yes
+134,18,UWK2,Ravi,Singh,India,wicketkeeper,LHB,,,30,2026-0040,yes
+135,19,UFA2,K.M,Asif,India,bowler,RHB,RIGHT ARM Fast Medium,pace,40,2026-0192,yes
+136,19,UFA2,Sakib,Hussain,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0062,yes
+137,19,UFA2,Mohammad,Izhar,India,bowler,RHB,LEFT ARM Fast Medium,pace,30,2026-0063,yes
+138,19,UFA2,Vidwath,Kaverappa,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0193,yes
+139,19,UFA2,Vijay,Kumar,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0194,yes
+140,19,UFA2,Vidyadhar,Patil,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0195,yes
+141,19,UFA2,PV.Satyanarayana,Raju,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0196,yes
+142,19,UFA2,Onkar,Tarmale,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0064,yes
+143,19,UFA2,Prithviraj,Yarra,India,bowler,LHB,LEFT ARM Fast,pace,30,2026-0065,yes
+144,20,USP2,Shubham,Agrawal,India,bowler,RHB,RIGHT ARM Leg Spin,spin,40,2026-0197,yes
+145,20,USP2,Murugan,Ashwin,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0198,yes
+146,20,USP2,Tejas,Baroka,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0199,yes
+147,20,USP2,K.C.,Cariappa,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0200,yes
+148,20,USP2,Kartik,Chadha,India,bowler,LHB,RIGHT ARM Leg Spin,spin,30,2026-0201,yes
+149,20,USP2,Pravin,Dubey,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0066,yes
+150,20,USP2,Mohit,Rathee,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0202,yes
+151,20,USP2,Himanshu,Sharma,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0203,yes
+152,20,USP2,Bailapudi,Yeswanth,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,,no (not in final shortlist)
+153,21,AL3,Rehan,Ahmed,England,all-rounder,RHB,RIGHT ARM Leg Spin,spin,75,2026-0115,yes
+154,21,AL3,Cooper,Connolly,Australia,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,200,2026-0017,yes
+155,21,AL3,Tom,Curran,England,all-rounder,RHB,RIGHT ARM Fast,pace,200,2026-0116,yes
+156,21,AL3,Bevon-John,Jacobs,New Zealand,all-rounder,RHB,RIGHT ARM Medium,pace,75,2026-0117,yes
+157,21,AL3,Daniel,Lawrence,England,all-rounder,RHB,RIGHT ARM Off Spin,spin,200,2026-0118,yes
+158,21,AL3,George,Linde,South Africa,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,100,2026-0119,yes
+159,21,AL3,Gulbadin,Naib,Afghanistan,all-rounder,RHB,RIGHT ARM Medium,pace,100,2026-0120,yes
+160,21,AL3,William,Sutherland,Australia,all-rounder,RHB,RIGHT ARM Fast,pace,100,2026-0121,yes
+161,21,AL3,Beau,Webster,Australia,all-rounder,RHB,RIGHT ARM Fast Medium,pace,125,2026-0122,yes
+162,22,FA3,Taskin,Ahmed,Bangladesh,bowler,LHB,RIGHT ARM Fast,pace,75,2026-0123,yes
+163,22,FA3,Richard,Gleeson,England,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0124,yes
+164,22,FA3,Alzarri,Joseph,West Indies,bowler,RHB,RIGHT ARM Fast,pace,200,2026-0125,yes
+165,22,FA3,Shamar,Joseph,West Indies,bowler,LHB,RIGHT ARM Fast,pace,75,2026-0126,yes
+166,22,FA3,Riley,Meredith,Australia,bowler,RHB,RIGHT ARM Fast,pace,150,2026-0127,yes
+167,22,FA3,Jhye,Richardson,Australia,bowler,RHB,RIGHT ARM Fast,pace,150,2026-0128,yes
+168,22,FA3,Navdeep,Saini,India,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0129,yes
+169,22,FA3,Naveen,Ul Haq,Afghanistan,bowler,RHB,RIGHT ARM Medium,pace,200,2026-0130,yes
+170,22,FA3,Luke,Wood,England,bowler,LHB,LEFT ARM Fast,pace,75,2026-0050,yes
+171,23,UBA3,Kunal,Chandela,India,batter,RHB,,,30,2026-0205,yes
+172,23,UBA3,Ayush,Doseja,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0206,yes
+173,23,UBA3,Qamran,Iqbal,India,batter,RHB,RIGHT ARM Leg Spin,spin,30,2026-0207,yes
+174,23,UBA3,M.Dheeraj,Kumar,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0208,yes
+175,23,UBA3,Bhanu,Pania,India,batter,RHB,,,30,2026-0209,yes
+176,23,UBA3,Sahil,Parakh,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0067,yes
+177,23,UBA3,Arsh Kabir,Ranga,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0210,yes
+178,23,UBA3,Adarsh,Singh,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0211,yes
+179,24,UAL3,Manoj,Bhandage,India,all-rounder,LHB,RIGHT ARM Fast Medium,pace,30,2026-0212,yes
+180,24,UAL3,Mayank,Dagar,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0213,yes
+181,24,UAL3,Raghav,Goyal,India,all-rounder,LHB,LEFT ARM Slow Unorthodox,spin,30,2026-0214,yes
+182,24,UAL3,Manvanth,Kumar,India,all-rounder,LHB,RIGHT ARM Fast Medium,pace,30,2026-0215,yes
+183,24,UAL3,Abid,Mushtaq,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0216,yes
+184,24,UAL3,Jalaj,Saxena,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,40,2026-0217,yes
+185,24,UAL3,Atit,Sheth,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0218,yes
+186,24,UAL3,Hritik,Shokeen,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0219,yes
+187,24,UAL3,Jagadeesha,Suchith,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0220,yes
+188,24,UAL3,Tanay,Thyagarajann,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0221,yes
+189,25,UWK3,Joe,Clarke,England,wicketkeeper,RHB,,,50,2026-0222,yes
+190,25,UWK3,Connor,Esterhuizen,South Africa,wicketkeeper,RHB,RIGHT ARM Off Spin,spin,30,2026-0223,yes
+191,25,UWK3,Ajitesh,Guruswamy,India,wicketkeeper,RHB,,,30,,no (not in final shortlist)
+192,25,UWK3,Siddharth,Joon,India,wicketkeeper,LHB,,,30,2026-0225,yes
+193,25,UWK3,Tom,Moores,England,wicketkeeper,LHB,,,40,2026-0226,yes
+194,25,UWK3,Bipin,Saurabh,India,wicketkeeper,RHB,,,30,2026-0227,yes
+195,25,UWK3,Vishnu,Solanki,India,wicketkeeper,RHB,,,30,2026-0228,yes
+196,25,UWK3,Hardik,Tamore,India,wicketkeeper,RHB,RIGHT ARM Off Spin,spin,30,2026-0229,yes
+197,26,UFA3,Sayan,Ghosh,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0230,yes
+198,26,UFA3,Money,Grewal,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0231,yes
+199,26,UFA3,Arpit,Guleria,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0232,yes
+200,26,UFA3,Sunil,Kumar,India,bowler,LHB,LEFT ARM Fast Medium,pace,30,2026-0233,yes
+201,26,UFA3,Tristan,Luus,South Africa,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0234,yes
+202,26,UFA3,Divesh,Sharma,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0235,yes
+203,26,UFA3,Abhilash,Shetty,India,bowler,LHB,LEFT ARM Fast,pace,30,2026-0236,yes
+204,26,UFA3,Irfan,Umair,India,bowler,LHB,LEFT ARM Fast Medium,pace,30,2026-0237,yes
+205,26,UFA3,Kuldip,Yadav,India,bowler,LHB,LEFT ARM Fast Medium,pace,30,2026-0238,yes
+206,27,USP3,Manan,Bhardwaj,India,bowler,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0239,yes
+207,27,USP3,Shreyas,Chavan,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0240,yes
+208,27,USP3,Parikshit,Dhanak,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0241,yes
+209,27,USP3,Chintal,Gandhi,India,bowler,LHB,RIGHT ARM Leg Spin,spin,30,2026-0242,yes
+210,27,USP3,Dharmendrasinh,Jadeja,India,bowler,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0243,yes
+211,27,USP3,Amit,Kumar,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0068,yes
+212,27,USP3,Vishal,Nishad,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0069,yes
+213,27,USP3,Saumy,Pandey,India,bowler,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0244,yes
+214,27,USP3,Jhathavedh,Subramanyan,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0245,yes
+215,28,AL4,Muhammad,Abbas,New Zealand,all-rounder,RHB,LEFT ARM Fast Medium,pace,75,2026-0131,yes
+216,28,AL4,Charith,Asalanka,Sri Lanka,all-rounder,LHB,RIGHT ARM Off Spin,spin,100,2026-0132,yes
+217,28,AL4,Roston,Chase,West Indies,all-rounder,RHB,RIGHT ARM Off Spin,spin,125,2026-0133,yes
+218,28,AL4,Liam,Dawson,England,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,200,2026-0134,yes
+219,28,AL4,George,Garton,England,all-rounder,LHB,LEFT ARM Fast,pace,75,2026-0135,yes
+220,28,AL4,Kyle,Mayers,West Indies,all-rounder,LHB,RIGHT ARM Fast Medium,pace,125,2026-0136,yes
+221,28,AL4,Dwaine,Pretorius,South Africa,all-rounder,RHB,RIGHT ARM Fast Medium,pace,100,2026-0137,yes
+222,28,AL4,Nathan,Smith,New Zealand,all-rounder,RHB,RIGHT ARM Fast Medium,pace,75,2026-0138,yes
+223,28,AL4,Dunith,Wellalage,Sri Lanka,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,75,2026-0139,yes
+224,29,FA4,Jason,Behrendorff,Australia,bowler,RHB,LEFT ARM Fast Medium,pace,150,2026-0140,yes
+225,29,FA4,Tanzim Hasan,Sakib,Bangladesh,bowler,RHB,RIGHT ARM Fast Medium,pace,75,2026-0141,yes
+226,29,FA4,Matthew,Potts,England,bowler,RHB,RIGHT ARM Fast Medium,pace,75,2026-0142,yes
+227,29,FA4,Nahid,Rana,Bangladesh,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0143,yes
+228,29,FA4,Olly,Stone,England,bowler,RHB,RIGHT ARM Fast,pace,125,2026-0144,yes
+229,29,FA4,Joshua,Tongue,England,bowler,RHB,RIGHT ARM Fast,pace,100,2026-0145,yes
+230,29,FA4,Sandeep,Warrier,India,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0146,yes
+231,30,UBA4,Sachin,Dhas,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0246,yes
+232,30,UBA4,Miles,Hammond,England,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0247,yes
+233,30,UBA4,Ahammed,Imran,India,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0248,yes
+234,30,UBA4,Vishvarajsinh,Jadeja,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0249,yes
+235,30,UBA4,Ayaz,Khan,India,batter,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0250,yes
+236,30,UBA4,Daniel,Lategan,England,batter,LHB,RIGHT ARM Off Spin,spin,30,2026-0251,yes
+237,30,UBA4,Siddhant,Rana,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0252,yes
+238,30,UBA4,Aaron,Varghese,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0253,yes
+239,31,UAL4,Atharva,Ankolekar,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0070,yes
+240,31,UAL4,Abdul,Bazith,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0254,yes
+241,31,UAL4,Karan,Lal,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0255,yes
+242,31,UAL4,Shams,Mulani,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0256,yes
+243,31,UAL4,Ripal,Patel,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0257,yes
+244,31,UAL4,Prince,Rai,India,all-rounder,RHB,RIGHT ARM Leg Spin,spin,30,2026-0258,yes
+245,31,UAL4,Vivrant,Sharma,India,all-rounder,LHB,RIGHT ARM Leg Spin,spin,30,2026-0259,yes
+246,31,UAL4,Utkarsh,Singh,India,all-rounder,LHB,RIGHT ARM Off Spin,spin,30,2026-0260,yes
+247,31,UAL4,Ayush,Vartak,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0261,yes
+248,31,UAL4,Sanjay,Yadav,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0262,yes
+249,32,UFA4,Sayed Irfan,Aftab,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0263,yes
+250,32,UFA4,Esakkimuthu,Ayyakutti,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0264,yes
+251,32,UFA4,Praful,Hinge,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0071,yes
+252,32,UFA4,Pankaj,Jaswal,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0265,yes
+253,32,UFA4,Kulwant,Khejroliya,India,bowler,LHB,LEFT ARM Fast Medium,pace,30,2026-0266,yes
+254,32,UFA4,Ravi,Kumar,India,bowler,LHB,LEFT ARM Medium,pace,30,2026-0267,yes
+255,32,UFA4,Rajan,Kumar,India,bowler,LHB,LEFT ARM Fast,pace,30,2026-0268,yes
+256,32,UFA4,Safvan,Patel,India,bowler,RHB,LEFT ARM Fast Medium,pace,30,2026-0269,yes
+257,32,UFA4,Ishan,Porel,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0270,yes
+258,33,USP4,Purav,Agarwal,India,bowler,RHB,RIGHT ARM Off Spin,spin,30,2026-0271,yes
+259,33,USP4,Jikku,Bright,India,bowler,RHB,RIGHT ARM Off Spin,spin,30,2026-0272,yes
+260,33,USP4,Yash,Dicholkar,India,bowler,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0273,yes
+261,33,USP4,Arab,Gul,Afghanistan,bowler,RHB,RIGHT ARM Leg Spin,spin,40,2026-0274,yes
+262,33,USP4,Rakibul,Hasan,Bangladesh,bowler,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0275,yes
+263,33,USP4,Traveen,Mathew,Sri Lanka,bowler,RHB,RIGHT ARM Off Spin,spin,30,2026-0276,yes
+264,33,USP4,Naman,Pushpak,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0277,yes
+265,33,USP4,Izaz,Sawariya,India,bowler,RHB,RIGHT ARM Leg Spin,spin,30,2026-0278,yes
+266,33,USP4,Roshan,Wagshare,India,bowler,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0279,yes
+267,34,FA5,Wesley,Agar,Australia,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0147,yes
+268,34,FA5,Binura,Fernando,Sri Lanka,bowler,RHB,LEFT ARM Fast Medium,pace,75,2026-0148,yes
+269,34,FA5,Md Shoriful,Islam,Bangladesh,bowler,LHB,LEFT ARM Fast Medium,pace,75,2026-0149,yes
+270,34,FA5,Joshua,Little,Ireland,bowler,RHB,LEFT ARM Fast Medium,pace,75,2026-0150,yes
+271,34,FA5,Obed,McCoy,West Indies,bowler,LHB,LEFT ARM Fast,pace,75,2026-0151,yes
+272,34,FA5,Billy,Stanlake,Australia,bowler,RHB,RIGHT ARM Fast,pace,75,2026-0152,yes
+273,35,UAL5,R.S,Ambrish,India,all-rounder,LHB,RIGHT ARM Fast Medium,pace,30,2026-0280,yes
+274,35,UAL5,Nikhil,Chaudhary,Australia,all-rounder,RHB,RIGHT ARM Leg Spin,spin,40,2026-0281,yes
+275,35,UAL5,Krains,Fuletra,India,all-rounder,RHB,LEFT ARM Slow Unorthodox,spin,30,2026-0072,yes
+276,35,UAL5,Macneil,Noronha,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0282,yes
+277,35,UAL5,R,Rajkumar,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0283,yes
+278,35,UAL5,Ninad,Rathva,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0284,yes
+279,35,UAL5,Sunny,Sandhu,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0285,yes
+280,35,UAL5,Shivalik,Sharma,India,all-rounder,LHB,RIGHT ARM Leg Spin,spin,30,2026-0286,yes
+281,35,UAL5,Siddharth,Yadav,India,all-rounder,LHB,RIGHT ARM Fast Medium,pace,30,2026-0287,yes
+282,35,UAL5,R.Sonu,Yadav,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0288,yes
+283,36,UFA5,Waseem,Khanday,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0289,yes
+284,36,UFA5,Atif,Mushtaq,India,bowler,LHB,RIGHT ARM Fast Medium,pace,30,2026-0290,yes
+285,36,UFA5,Atal,Rai,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0291,yes
+286,36,UFA5,C.Rakshann,Readdi,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0292,yes
+287,36,UFA5,Manish,Reddy,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0293,yes
+288,36,UFA5,Nishanth,Saranu,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0294,yes
+289,36,UFA5,Deependra,Singh,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0295,yes
+290,36,UFA5,Rajat,Verma,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0296,yes
+291,36,UFA5,Rohit,Yadav,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0297,yes
+292,37,UAL6,Emanjot,Chahal,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0298,yes
+293,37,UAL6,Shubhang,Hegde,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0299,yes
+294,37,UAL6,Bal,Krishna,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0300,yes
+295,37,UAL6,Vihaan,Malhotra,India,all-rounder,LHB,RIGHT ARM Off Spin,spin,30,2026-0073,yes
+296,37,UAL6,Khilan,Patel,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0301,yes
+297,37,UAL6,Delano,Potgieter,South Africa,all-rounder,LHB,RIGHT ARM Medium,pace,30,2026-0302,yes
+298,37,UAL6,Hardik,Raj,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0303,yes
+299,37,UAL6,Sarthak,Ranjan,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0074,yes
+300,37,UAL6,Parth,Rekhade,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0304,yes
+301,37,UAL6,Tiaan,Van Vuuren,South Africa,all-rounder,RHB,LEFT ARM Fast Medium,pace,30,2026-0305,yes
+302,38,UFA6,Shreevatsha,Acharya,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0306,yes
+303,38,UFA6,Sadek,Hussain,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0307,yes
+304,38,UFA6,Shubham,Kapse,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0308,yes
+305,38,UFA6,Aaqib,Khan,India,bowler,RHB,RIGHT ARM Fast Medium,pace,30,2026-0309,yes
+306,38,UFA6,Sabir,Khan,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0310,yes
+307,38,UFA6,Bayanda,Majola,South Africa,bowler,LHB,RIGHT ARM Fast,pace,30,2026-0311,yes
+308,38,UFA6,Srihari,Nair,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0312,yes
+309,38,UFA6,Brijesh,Sharma,India,bowler,RHB,RIGHT ARM Fast,pace,30,2026-0075,yes
+310,38,UFA6,Aman,Shekhawat,India,bowler,RHB,LEFT ARM Fast Medium,pace,30,2026-0313,yes
+311,39,UAL7,Himanshu,Bisht,India,all-rounder,RHB,RIGHT ARM Leg Spin,spin,30,2026-0314,yes
+312,39,UAL7,Shreyan,Chakraborty,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0315,yes
+313,39,UAL7,Kanishk,Chouhan,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0076,yes
+314,39,UAL7,Mayank,Gusain,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0316,yes
+315,39,UAL7,Akash,Pugazhanthi,India,all-rounder,LHB,RIGHT ARM Off Spin,spin,30,2026-0317,yes
+316,39,UAL7,Abhimanyusingh,Rajput,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0318,yes
+317,39,UAL7,Shubham,Rana,India,all-rounder,LHB,LEFT ARM Slow Unorthodox,spin,30,2026-0319,yes
+318,39,UAL7,Arpit,Rana,India,all-rounder,LHB,RIGHT ARM Off Spin,spin,30,2026-0320,yes
+319,39,UAL7,Maramreddy,Reddy,India,all-rounder,RHB,RIGHT ARM Leg Spin,spin,30,2026-0321,yes
+320,39,UAL7,Sagar,Solanki,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0322,yes
+321,40,UAL8,Aryaman Singh,Dhaliwal,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0323,yes
+322,40,UAL8,Daksh,Kamra,India,all-rounder,RHB,RIGHT ARM Leg Spin,spin,30,2026-0077,yes
+323,40,UAL8,Vishal,Mandwal,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0324,yes
+324,40,UAL8,Arfaz,Mohammad,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0325,yes
+325,40,UAL8,Hemang,Patel,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0326,yes
+326,40,UAL8,Mridul,Surroch,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0327,yes
+327,40,UAL8,Anuj,Thakral,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0328,yes
+328,40,UAL8,Parth,Vats,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0329,yes
+329,40,UAL8,Lalit,Yadav,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0330,yes
+330,40,UAL8,Nitin Sai,Yadav,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0331,yes
+331,41,UAL9,Krish,Bhagat,India,all-rounder,RHB,RIGHT ARM Fast,pace,30,2026-0332,yes
+332,41,UAL9,Prerit,Dutta,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0333,yes
+333,41,UAL9,Sammar,Gajjar,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,,no (not in final shortlist)
+334,41,UAL9,Nasir,Lone,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0334,yes
+335,41,UAL9,Ishan,Mulchandani,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0335,yes
+336,41,UAL9,Akhil,Scaria,India,all-rounder,LHB,RIGHT ARM Medium,pace,30,2026-0336,yes
+337,41,UAL9,Muhammed,Sharafuddeen,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0337,yes
+338,41,UAL9,K.Ajay,Singh,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0338,yes
+339,41,UAL9,Ritik,Tada,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0339,yes
+340,41,UAL9,Luckyrajsinh,Vaghela,India,all-rounder,RHB,RIGHT ARM Fast Medium,pace,30,2026-0340,yes
+341,42,UAL10,Mohamed,Ali,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0341,yes
+342,42,UAL10,Madhav,Bajaj,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0342,yes
+343,42,UAL10,Akshu,Bajwa,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0343,yes
+344,42,UAL10,Varun Raj Singh,Bisht,India,all-rounder,RHB,RIGHT ARM Off Spin,spin,30,2026-0344,yes
+345,42,UAL10,Rishabh,Chauhan,India,all-rounder,RHB,LEFT ARM Slow Orthodox,spin,30,2026-0345,yes
+346,42,UAL10,Jack,Edwards,Australia,all-rounder,RHB,RIGHT ARM Fast Medium,pace,50,2026-0018,yes
+347,42,UAL10,Dian,Forrester,South Africa,all-rounder,LHB,RIGHT ARM Medium,pace,30,2026-0346,yes
+348,42,UAL10,Dhurmil,Matkar,India,all-rounder,LHB,LEFT ARM Slow Orthodox,spin,30,2026-0347,yes
+349,42,UAL10,Shiva,Singh,India,all-rounder,RHB,LEFT ARM Slow Unorthodox,spin,30,2026-0348,yes
+350,42,UAL10,Parikshit,Valsangkar,India,all-rounder,RHB,RIGHT ARM Leg Spin,spin,30,2026-0349,yes
+351,42,UAL10,Mani Sankar,Mura Singh,India,all-rounder,LHB,RIGHT ARM Fast Medium,pace,30,2026-0350,yes
+352,42,UAL10,Virandeep,Singh,Malaysia,all-rounder,RHB,LEFT ARM Slow Unorthodox,spin,30,,no (not in final shortlist)
+353,42,UAL10,Chama,Milind,India,all-rounder,LHB,LEFT ARM Fast Medium,pace,30,2026-0351,yes
+354,25,UWK3,K.L.,Shrijith,India,wicketkeeper,LHB,,,30,,no (not in final shortlist)
+355,28,AL4,Eathan,Bosch,South Africa,all-rounder,RHB,RIGHT ARM Fast Medium,pace,75,,no (not in final shortlist)
+356,28,AL4,Chris,Green,Australia,all-rounder,RHB,RIGHT ARM Off Spin,spin,75,,no (not in final shortlist)
+357,30,UBA4,Swastik,Chikara,India,batter,RHB,RIGHT ARM Off Spin,spin,30,2026-0352,yes
+358,30,UBA4,Rahul Raj,Namala,India,batter,RHB,RIGHT ARM Off Spin,spin,30,,no (not in final shortlist)
+359,30,UBA4,Virat,Singh,India,batter,LHB,RIGHT ARM Off Spin,spin,30,,no (not in final shortlist)
+360,43,ADD,Vijayakanth Viyaskanth,,,bowler,,,,75,2026-0114,added after the published list
+361,43,ADD,Yeswanth Bailapudi,,,,,,,30,2026-0204,added after the published list
+362,43,ADD,Guruswamy Ajitesh,,,batter,,,,30,2026-0224,added after the published list

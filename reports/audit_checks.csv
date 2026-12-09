@@ -1,0 +1,40 @@
+id,severity,area,finding,value
+INV1,info,coverage,Auction events covered,"19 seasons, 2008-2026, 2008-02-20 to 2025-12-16"
+INV2,info,coverage,Rows by status,"{'unsold': 3905, 'sold': 1635, 'retained': 46}"
+INV3,info,coverage,'season' is the IPL season the auction was held for (e.g. season 2019 = auction of 18 Dec 2018),2397 auctions are dated in the year before their season
+COV1,info,unsold,Seasons with a complete auction list (unsold players usable as negatives),"[2008, 2012, 2013, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]"
+COV2,warn,unsold,Seasons where unsold players are partial or missing,"[2009, 2010, 2011, 2015, 2016]"
+COV3,warn,base price,Seasons where >50% of base prices are missing,"[2015, 2019, 2021]"
+COV4,warn,profile,capped/uncapped is missing for nearly everyone (only 2014 and 2026 have it),84% missing overall
+COV5,warn,profile,Playing role missing,"36% of rows overall, 10% of sold players; worst for unsold players"
+COV6,warn,called/not called,under_hammer is 'unknown' for most rows,43%
+INT1,error,price,Sold rows with no price,2025 Yuvraj Chaudhary
+INT2,ok,price,Sold price below base price,0
+INT3,ok,price,Unsold rows carrying a price,0
+INT4,warn,price,Seasons where the price shares do not sum to 1,[2023]
+INT5,ok,currency,2008-2013 prices: INR figure equals USD x the stated fx rate,max relative gap 0.00015
+INT6,warn,currency,"USD-era prices are converted at one approximate rate per auction, so they are not comparable with later years in rupee terms; use shares of season spend","{2008: 39.8, 2009: 48.9, 2010: 46.2, 2011: 45.3, 2012: 49.3, 2013: 53.7}"
+INT7,warn,retentions,"Retained players appear for 2025 only; their prices are retention salaries, not auction prices, and have no base price","46 rows, seasons [np.int64(2025)]"
+ENT1,info,duplicates,Same name twice in one auction (source marks them as two players),"35 rows, 17 flagged"
+ENT2,warn,duplicates,Same name twice in one auction but NOT flagged,18 rows
+ENT3,warn,franchise,Franchise name variants (rebrands plus one typo 'Delhi Dardevils'),"{'DC': ['Delhi Daredevils', 'Delhi Dardevils', 'Delhi Capitals'], 'PBKS': ['Kings XI Punjab', 'Punjab Kings'], 'RCB': ['Royal Challengers Bangalore', 'Royal Challengers Bengaluru'], 'RPS': ['Rising Pune Supergiant', 'Rising Pune Supergiants']}"
+ENT4,error,player identity,Person IDs shared by names with different first names (probable wrong merges: one player inherits another one's statistics),"9 person IDs, e.g. 271f83cd: Sanjay Yadav, Sonu Yadav, Suryakumar Yadav; 2e171977: Akshar Patel, Ansh Patel, Axar Patel; 41eb4a4f: Rajan Kumar, Ramesh Kumar, Ranganath Vinay Kumar; 759ac88f: Manan Sharma, Mohit Sharma"
+ENT5,warn,player identity,Same person ID appears twice in one auction,26 cases
+MAT1,info,matching,Link confidence,"{'high': 3326, 'none': 1883, 'medium': 377}"
+MAT2,warn,matching,Bought/retained players with no link to match data,"176 rows, Rs 254 cr of Rs 3815 cr spent; many are genuine debutants, but some are known IPL players (see reports/proposed_links.csv)"
+MAT3,error,features,"Unlinked players have IPL career stats of 0 (not missing). A model reads that as ""proven to have played nothing"", e.g. Dinesh Karthik at Rs 12.5 cr in 2014",100% of unlinked rows are zero-filled
+LEAK1,ok,look-ahead,IPL career-match counts recomputed from the match table using only matches dated before each auction,0 mismatches in 3326 rows
+LEAK2,error,target leakage,"bought_by_last_franchise is computed from the buyer, so it only exists for players who were sold or retained (never for unsold). Do not use it as a predictor",unsold rows with a value: 0; sold rows with a value: 901 of 1635
+LEAK3,warn,look-ahead,"role_source 'listed (other season)' copies the role from a different year's list, which may be later than the auction",32% of rows
+LEAK4,info,columns,Outcome columns that must never be predictors,"status, under_hammer, franchise_id, team_name_at_auction, sold_price_lakh, sold_price_cr, sold_price_usd, price_to_base, share_of_season_spend, price_rank_in_season, bought_by_last_franchise"
+LEAK5-base_price_lakh,error,missingness leak,A missing base_price_lakh reveals the outcome: P(sold | missing) vs P(sold | present). Never feed missing-value flags of this field to a sale model,0.00 vs 0.29 (10% missing)
+LEAK5-role,error,missingness leak,A missing role reveals the outcome: P(sold | missing) vs P(sold | present). Never feed missing-value flags of this field to a sale model,0.05 vs 0.38 (36% missing)
+LEAK5-nationality,error,missingness leak,A missing nationality reveals the outcome: P(sold | missing) vs P(sold | present). Never feed missing-value flags of this field to a sale model,0.00 vs 0.27 (2% missing)
+SMAT1,warn,domestic data,"Syed Mushtaq Ali match data is partial (Cricsheet has some tournaments only), so smat_* means different things in different years","player-matches by year: {'2016': 1826, '2018': 1737, '2019': 5742, '2021': 3982, '2022': 1039, '2023': 921, '2024': 176}"
+MISS-OPENING,missing,missing input,opening purse per team,not in any supplied file
+MISS-AUCTION,missing,missing input,auction order / player sets,not in any supplied file
+MISS-DATE,missing,missing input,date of birth / age,not in any supplied file
+MISS-BOWLING,missing,missing input,bowling style / batting hand / position,not in any supplied file
+MISS-WICKETKEEPING,missing,missing input,wicketkeeping flag,not in any supplied file
+MISS-BID-BY-BID,missing,missing input,bid-by-bid log,not in any supplied file
+MISS-RETENTION,missing,missing input,retention / trade / release lists,not in any supplied file

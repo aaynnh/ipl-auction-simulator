@@ -1,0 +1,359 @@
+1|1|BA1|Devon|Conway|New Zealand|BATTER|LHB||200
+2|1|BA1|Jake|Fraser-McGurk|Australia|BATTER|RHB||200
+3|1|BA1|Cameron|Green|Australia|BATTER|RHB|RIGHT ARM Fast|200
+4|1|BA1|Sarfaraz|Khan|India|BATTER|RHB|RIGHT ARM Leg Spin|75
+5|1|BA1|David|Miller|South Africa|BATTER|LHB||200
+6|1|BA1|Prithvi|Shaw|India|BATTER|RHB||75
+7|2|AL1|Gus|Atkinson|England|ALL-ROUNDER|RHB|RIGHT ARM Fast|200
+8|2|AL1|Wanindu|Hasaranga|Sri Lanka|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|200
+9|2|AL1|Deepak|Hooda|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|75
+10|2|AL1|Venkatesh|Iyer|India|ALL-ROUNDER|LHB|RIGHT ARM Medium|200
+11|2|AL1|Liam|Livingstone|England|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|200
+12|2|AL1|Wiaan|Mulder|South Africa|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|100
+13|2|AL1|Rachin|Ravindra|New Zealand|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|200
+14|3|WK1|Finn|Allen|New Zealand|WICKETKEEPER|RHB||200
+15|3|WK1|Jonny|Bairstow|England|WICKETKEEPER|RHB||100
+16|3|WK1|K.S.|Bharat|India|WICKETKEEPER|RHB||75
+17|3|WK1|Quinton|De Kock|South Africa|WICKETKEEPER|LHB||100
+18|3|WK1|Ben|Duckett|England|WICKETKEEPER|LHB||200
+19|3|WK1|Rahmanullah|Gurbaz|Afghanistan|WICKETKEEPER|RHB||150
+20|3|WK1|Jamie|Smith|England|WICKETKEEPER|RHB||200
+21|4|FA1|Gerald|Coetzee|South Africa|BOWLER|RHB|RIGHT ARM Fast|200
+22|4|FA1|Akash|Deep|India|BOWLER|RHB|RIGHT ARM Fast|100
+23|4|FA1|Jacob|Duffy|New Zealand|BOWLER|RHB|RIGHT ARM Fast Medium|200
+24|4|FA1|Fazalhaq|Farooqi|Afghanistan|BOWLER|RHB|LEFT ARM Fast Medium|100
+25|4|FA1|Matt|Henry|New Zealand|BOWLER|RHB|RIGHT ARM Fast Medium|200
+26|4|FA1|Spencer|Johnson|Australia|BOWLER|LHB|LEFT ARM Fast|150
+27|4|FA1|Shivam|Mavi|India|BOWLER|RHB|RIGHT ARM Fast Medium|75
+28|4|FA1|Anrich|Nortje|South Africa|BOWLER|RHB|RIGHT ARM Fast|200
+29|4|FA1|Matheesha|Pathirana|Sri Lanka|BOWLER|RHB|RIGHT ARM Fast|200
+30|5|SP1|Ravi|Bishnoi|India|BOWLER|RHB|RIGHT ARM Leg Spin|200
+31|5|SP1|Rahul|Chahar|India|BOWLER|RHB|RIGHT ARM Leg Spin|100
+32|5|SP1|Akeal|Hosein|West Indies|BOWLER|LHB|LEFT ARM Slow Orthodox|200
+33|5|SP1|Mujeeb|Rahman|Afghanistan|BOWLER|RHB|RIGHT ARM Off Spin|200
+34|5|SP1|Maheesh|Theekshana|Sri Lanka|BOWLER|RHB|RIGHT ARM Off Spin|200
+35|6|UBA1|Aarya|Desai|India|BATTER|LHB|RIGHT ARM Off Spin|30
+36|6|UBA1|Yash|Dhull|India|BATTER|RHB|RIGHT ARM Leg Spin|30
+37|6|UBA1|Abhinav|Manohar|India|BATTER|RHB|RIGHT ARM Leg Spin|30
+38|6|UBA1|Anmolpreet|Singh|India|BATTER|RHB|RIGHT ARM Off Spin|30
+39|6|UBA1|Atharva|Taide|India|BATTER|LHB|LEFT ARM Slow Orthodox|30
+40|6|UBA1|Abhinav|Tejrana|India|BATTER|LHB|RIGHT ARM Off Spin|30
+41|7|UAL1|Auqib|Dar|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+42|7|UAL1|Rajvardhan|Hangargekar|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|40
+43|7|UAL1|Tanush|Kotian|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+44|7|UAL1|Shivang|Kumar|India|ALL-ROUNDER|RHB|LEFT ARM Slow Unorthodox|30
+45|7|UAL1|Mahipal|Lomror|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|50
+46|7|UAL1|Kamlesh|Nagarkoti|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+47|7|UAL1|Vijay|Shankar|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+48|7|UAL1|Sanvir|Singh|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+49|7|UAL1|Edhen|Tom|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+50|7|UAL1|Prashant|Veer|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+51|8|UWK1|Ruchit|Ahir|India|WICKETKEEPER|RHB||30
+52|8|UWK1|Vansh|Bedi|India|WICKETKEEPER|RHB||30
+53|8|UWK1|Mukul|Choudhary|India|WICKETKEEPER|RHB||30
+54|8|UWK1|Tushar|Raheja|India|WICKETKEEPER|LHB||30
+55|8|UWK1|Kartik|Sharma|India|WICKETKEEPER|RHB||30
+56|8|UWK1|Tejasvi|Singh|India|WICKETKEEPER|RHB|RIGHT ARM Off Spin|30
+57|9|UFA1|Raj|Limbani|India|BOWLER|LHB|RIGHT ARM Fast Medium|30
+58|9|UFA1|Akash|Madhwal|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+59|9|UFA1|Sushant|Mishra|India|BOWLER|LHB|LEFT ARM Fast|30
+60|9|UFA1|Ashok|Sharma|India|BOWLER|RHB|RIGHT ARM Fast|30
+61|9|UFA1|Simarjeet|Singh|India|BOWLER|RHB|RIGHT ARM Fast|30
+62|9|UFA1|Naman|Tiwari|India|BOWLER|LHB|LEFT ARM Fast|30
+63|9|UFA1|Kartik|Tyagi|India|BOWLER|RHB|RIGHT ARM Fast|30
+64|10|USP1|Yash Raj|Punja|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+65|10|USP1|Vignesh|Puthur|India|BOWLER|RHB|LEFT ARM Slow Unorthodox|30
+66|10|USP1|Karn|Sharma|India|BOWLER|LHB|RIGHT ARM Leg Spin|50
+67|10|USP1|Shivam|Shukla|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+68|10|USP1|Kumar Kartikeya|Singh|India|BOWLER|RHB|LEFT ARM Slow Orthodox|30
+69|10|USP1|Prashant|Solanki|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+70|10|USP1|Wahidullah|Zadran|Afghanistan|BOWLER|RHB|RIGHT ARM Off Spin|30
+71|11|BA2|Mayank|Agarawal|India|BATTER|RHB|RIGHT ARM Off Spin|75
+72|11|BA2|Sediqullah|Atal|Afghanistan|BATTER|LHB||75
+73|11|BA2|Ackeem|Auguste|West Indies|BATTER|LHB|RIGHT ARM Leg Spin|75
+74|11|BA2|Reeza|Hendricks|South Africa|BATTER|RHB|RIGHT ARM Off Spin|100
+75|11|BA2|Pathum|Nissanka|Sri Lanka|BATTER|RHB||75
+76|11|BA2|Tim|Robinson|New Zealand|BATTER|RHB|RIGHT ARM Medium|75
+77|11|BA2|Steve|Smith|Australia|BATTER|RHB||200
+78|11|BA2|Rahul|Tripathi|India|BATTER|RHB|RIGHT ARM Medium|75
+79|12|AL2|Sean|Abbott|Australia|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|200
+80|12|AL2|Michael|Bracewell|New Zealand|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|200
+81|12|AL2|Ben|Dwarshuis|Australia|ALL-ROUNDER|LHB|LEFT ARM Fast Medium|100
+82|12|AL2|Zak|Foulkes|New Zealand|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|75
+83|12|AL2|Jason|Holder|West Indies|ALL-ROUNDER|RHB|RIGHT ARM Fast|200
+84|12|AL2|Daryl|Mitchell|New Zealand|ALL-ROUNDER|RHB|RIGHT ARM Medium|200
+85|12|AL2|Daniel|Sams|Australia|ALL-ROUNDER|RHB|LEFT ARM Fast Medium|100
+86|12|AL2|Dasun|Shanaka|Sri Lanka|ALL-ROUNDER|RHB|RIGHT ARM Fast|75
+87|12|AL2|Matthew|Short|Australia|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|150
+88|13|WK2|Tom|Banton|England|WICKETKEEPER|RHB||200
+89|13|WK2|Jordan|Cox|England|WICKETKEEPER|RHB||75
+90|13|WK2|Shai|Hope|West Indies|WICKETKEEPER|RHB||200
+91|13|WK2|Josh|Inglis|Australia|WICKETKEEPER|RHB||200
+92|13|WK2|Benjamin|McDermott|Australia|WICKETKEEPER|RHB||75
+93|13|WK2|Kusal|Mendis|Sri Lanka|WICKETKEEPER|RHB||75
+94|13|WK2|Kusal|Perera|Sri Lanka|WICKETKEEPER|LHB||100
+95|13|WK2|Tim|Seifert|New Zealand|WICKETKEEPER|RHB||150
+96|14|FA2|Kyle|Jamieson|New Zealand|BOWLER|RHB|RIGHT ARM Fast|200
+97|14|FA2|Saqib|Mahmood|England|BOWLER|RHB|RIGHT ARM Fast|150
+98|14|FA2|Adam|Milne|New Zealand|BOWLER|RHB|RIGHT ARM Fast|200
+99|14|FA2|Lungisani|Ngidi|South Africa|BOWLER|RHB|RIGHT ARM Fast Medium|200
+100|14|FA2|William|Orourke|New Zealand|BOWLER|RHB|RIGHT ARM Fast|200
+101|14|FA2|Mustafizur|Rahman|Bangladesh|BOWLER|LHB|LEFT ARM Fast Medium|200
+102|14|FA2|Chetan|Sakariya|India|BOWLER|LHB|LEFT ARM Medium|75
+103|14|FA2|Kuldeep|Sen|India|BOWLER|RHB|RIGHT ARM Fast|75
+104|14|FA2|Umesh|Yadav|India|BOWLER|RHB|RIGHT ARM Fast Medium|150
+105|15|SP2|Qais|Ahmad|Afghanistan|BOWLER|RHB|RIGHT ARM Leg Spin|75
+106|15|SP2|Rishad|Hossain|Bangladesh|BOWLER|RHB|RIGHT ARM Leg Spin|75
+107|15|SP2|Mohammad Waqar|Salamkheil|Afghanistan|BOWLER|RHB|LEFT ARM Slow Unorthodox|100
+108|15|SP2|Viyaskanth|Vijayakanth|Sri Lanka|BOWLER|RHB|RIGHT ARM Leg Spin|75
+109|16|UBA2|Ankit|Kumar|India|BATTER|LHB||30
+110|16|UBA2|Rohan|Kunnummal|India|BATTER|RHB|RIGHT ARM Off Spin|30
+111|16|UBA2|Danish|Malewar|India|BATTER|RHB|RIGHT ARM Leg Spin|30
+112|16|UBA2|Pukhraj|Mann|India|BATTER|LHB|RIGHT ARM Off Spin|30
+113|16|UBA2|Salman|Nizar|India|BATTER|LHB||30
+114|16|UBA2|Aman Rao|Perala|India|BATTER|RHB|RIGHT ARM Off Spin|30
+115|16|UBA2|Akshat|Raghuwanshi|India|BATTER|RHB||30
+116|16|UBA2|Manan|Vohra|India|BATTER|RHB||30
+117|17|UAL2|Yuvraj|Chaudhary|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+118|17|UAL2|Satvik|Deswal|India|ALL-ROUNDER|RHB|LEFT ARM Slow Unorthodox|30
+119|17|UAL2|Aman|Khan|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+120|17|UAL2|Darshan|Nalkande|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+121|17|UAL2|Vicky|Ostwal|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+122|17|UAL2|Sairaj|Patil|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+123|17|UAL2|Suyash|Prabhudessai|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+124|17|UAL2|Mayank|Rawat|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+125|17|UAL2|Harsh|Tyagi|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+126|17|UAL2|Mangesh|Yadav|India|ALL-ROUNDER|LHB|LEFT ARM Fast|30
+127|18|UWK2|Salil|Arora|India|WICKETKEEPER|RHB||30
+128|18|UWK2|Ricky|Bhui|India|WICKETKEEPER|RHB||30
+129|18|UWK2|Rahul|Buddhi|India|WICKETKEEPER|LHB|RIGHT ARM Leg Spin|30
+130|18|UWK2|Saurav|Chuahan|India|WICKETKEEPER|LHB|RIGHT ARM Off Spin|30
+131|18|UWK2|Yashvardhan|Dalal|India|WICKETKEEPER|RHB||30
+132|18|UWK2|Abhishek|Pathak|India|WICKETKEEPER|RHB||30
+133|18|UWK2|Kunal|Rathore|India|WICKETKEEPER|LHB||30
+134|18|UWK2|Ravi|Singh|India|WICKETKEEPER|LHB||30
+135|19|UFA2|K.M|Asif|India|BOWLER|RHB|RIGHT ARM Fast Medium|40
+136|19|UFA2|Sakib|Hussain|India|BOWLER|RHB|RIGHT ARM Fast|30
+137|19|UFA2|Mohammad|Izhar|India|BOWLER|RHB|LEFT ARM Fast Medium|30
+138|19|UFA2|Vidwath|Kaverappa|India|BOWLER|RHB|RIGHT ARM Fast|30
+139|19|UFA2|Vijay|Kumar|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+140|19|UFA2|Vidyadhar|Patil|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+141|19|UFA2|PV.Satyanarayana|Raju|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+142|19|UFA2|Onkar|Tarmale|India|BOWLER|RHB|RIGHT ARM Fast|30
+143|19|UFA2|Prithviraj|Yarra|India|BOWLER|LHB|LEFT ARM Fast|30
+144|20|USP2|Shubham|Agrawal|India|BOWLER|RHB|RIGHT ARM Leg Spin|40
+145|20|USP2|Murugan|Ashwin|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+146|20|USP2|Tejas|Baroka|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+147|20|USP2|K.C.|Cariappa|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+148|20|USP2|Kartik|Chadha|India|BOWLER|LHB|RIGHT ARM Leg Spin|30
+149|20|USP2|Pravin|Dubey|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+150|20|USP2|Mohit|Rathee|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+151|20|USP2|Himanshu|Sharma|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+152|20|USP2|Bailapudi|Yeswanth|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+153|21|AL3|Rehan|Ahmed|England|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|75
+154|21|AL3|Cooper|Connolly|Australia|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|200
+155|21|AL3|Tom|Curran|England|ALL-ROUNDER|RHB|RIGHT ARM Fast|200
+156|21|AL3|Bevon-John|Jacobs|New Zealand|ALL-ROUNDER|RHB|RIGHT ARM Medium|75
+157|21|AL3|Daniel|Lawrence|England|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|200
+158|21|AL3|George|Linde|South Africa|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|100
+159|21|AL3|Gulbadin|Naib|Afghanistan|ALL-ROUNDER|RHB|RIGHT ARM Medium|100
+160|21|AL3|William|Sutherland|Australia|ALL-ROUNDER|RHB|RIGHT ARM Fast|100
+161|21|AL3|Beau|Webster|Australia|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|125
+162|22|FA3|Taskin|Ahmed|Bangladesh|BOWLER|LHB|RIGHT ARM Fast|75
+163|22|FA3|Richard|Gleeson|England|BOWLER|RHB|RIGHT ARM Fast|75
+164|22|FA3|Alzarri|Joseph|West Indies|BOWLER|RHB|RIGHT ARM Fast|200
+165|22|FA3|Shamar|Joseph|West Indies|BOWLER|LHB|RIGHT ARM Fast|75
+166|22|FA3|Riley|Meredith|Australia|BOWLER|RHB|RIGHT ARM Fast|150
+167|22|FA3|Jhye|Richardson|Australia|BOWLER|RHB|RIGHT ARM Fast|150
+168|22|FA3|Navdeep|Saini|India|BOWLER|RHB|RIGHT ARM Fast|75
+169|22|FA3|Naveen|Ul Haq|Afghanistan|BOWLER|RHB|RIGHT ARM Medium|200
+170|22|FA3|Luke|Wood|England|BOWLER|LHB|LEFT ARM Fast|75
+171|23|UBA3|Kunal|Chandela|India|BATTER|RHB||30
+172|23|UBA3|Ayush|Doseja|India|BATTER|LHB|RIGHT ARM Off Spin|30
+173|23|UBA3|Qamran|Iqbal|India|BATTER|RHB|RIGHT ARM Leg Spin|30
+174|23|UBA3|M.Dheeraj|Kumar|India|BATTER|RHB|RIGHT ARM Off Spin|30
+175|23|UBA3|Bhanu|Pania|India|BATTER|RHB||30
+176|23|UBA3|Sahil|Parakh|India|BATTER|LHB|RIGHT ARM Off Spin|30
+177|23|UBA3|Arsh Kabir|Ranga|India|BATTER|LHB|RIGHT ARM Off Spin|30
+178|23|UBA3|Adarsh|Singh|India|BATTER|LHB|RIGHT ARM Off Spin|30
+179|24|UAL3|Manoj|Bhandage|India|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|30
+180|24|UAL3|Mayank|Dagar|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+181|24|UAL3|Raghav|Goyal|India|ALL-ROUNDER|LHB|LEFT ARM Slow Unorthodox|30
+182|24|UAL3|Manvanth|Kumar|India|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|30
+183|24|UAL3|Abid|Mushtaq|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+184|24|UAL3|Jalaj|Saxena|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|40
+185|24|UAL3|Atit|Sheth|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+186|24|UAL3|Hritik|Shokeen|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+187|24|UAL3|Jagadeesha|Suchith|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+188|24|UAL3|Tanay|Thyagarajann|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+189|25|UWK3|Joe|Clarke|England|WICKETKEEPER|RHB||50
+190|25|UWK3|Connor|Esterhuizen|South Africa|WICKETKEEPER|RHB|RIGHT ARM Off Spin|30
+191|25|UWK3|Ajitesh|Guruswamy|India|WICKETKEEPER|RHB||30
+192|25|UWK3|Siddharth|Joon|India|WICKETKEEPER|LHB||30
+193|25|UWK3|Tom|Moores|England|WICKETKEEPER|LHB||40
+194|25|UWK3|Bipin|Saurabh|India|WICKETKEEPER|RHB||30
+195|25|UWK3|Vishnu|Solanki|India|WICKETKEEPER|RHB||30
+196|25|UWK3|Hardik|Tamore|India|WICKETKEEPER|RHB|RIGHT ARM Off Spin|30
+197|26|UFA3|Sayan|Ghosh|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+198|26|UFA3|Money|Grewal|India|BOWLER|RHB|RIGHT ARM Fast|30
+199|26|UFA3|Arpit|Guleria|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+200|26|UFA3|Sunil|Kumar|India|BOWLER|LHB|LEFT ARM Fast Medium|30
+201|26|UFA3|Tristan|Luus|South Africa|BOWLER|RHB|RIGHT ARM Fast|30
+202|26|UFA3|Divesh|Sharma|India|BOWLER|RHB|RIGHT ARM Fast|30
+203|26|UFA3|Abhilash|Shetty|India|BOWLER|LHB|LEFT ARM Fast|30
+204|26|UFA3|Irfan|Umair|India|BOWLER|LHB|LEFT ARM Fast Medium|30
+205|26|UFA3|Kuldip|Yadav|India|BOWLER|LHB|LEFT ARM Fast Medium|30
+206|27|USP3|Manan|Bhardwaj|India|BOWLER|RHB|LEFT ARM Slow Orthodox|30
+207|27|USP3|Shreyas|Chavan|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+208|27|USP3|Parikshit|Dhanak|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+209|27|USP3|Chintal|Gandhi|India|BOWLER|LHB|RIGHT ARM Leg Spin|30
+210|27|USP3|Dharmendrasinh|Jadeja|India|BOWLER|LHB|LEFT ARM Slow Orthodox|30
+211|27|USP3|Amit|Kumar|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+212|27|USP3|Vishal|Nishad|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+213|27|USP3|Saumy|Pandey|India|BOWLER|LHB|LEFT ARM Slow Orthodox|30
+214|27|USP3|Jhathavedh|Subramanyan|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+215|28|AL4|Muhammad|Abbas|New Zealand|ALL-ROUNDER|RHB|LEFT ARM Fast Medium|75
+216|28|AL4|Charith|Asalanka|Sri Lanka|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|100
+217|28|AL4|Roston|Chase|West Indies|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|125
+218|28|AL4|Liam|Dawson|England|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|200
+219|28|AL4|George|Garton|England|ALL-ROUNDER|LHB|LEFT ARM Fast|75
+220|28|AL4|Kyle|Mayers|West Indies|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|125
+221|28|AL4|Dwaine|Pretorius|South Africa|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|100
+222|28|AL4|Nathan|Smith|New Zealand|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|75
+223|28|AL4|Dunith|Wellalage|Sri Lanka|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|75
+224|29|FA4|Jason|Behrendorff|Australia|BOWLER|RHB|LEFT ARM Fast Medium|150
+225|29|FA4|Tanzim Hasan|Sakib|Bangladesh|BOWLER|RHB|RIGHT ARM Fast Medium|75
+226|29|FA4|Matthew|Potts|England|BOWLER|RHB|RIGHT ARM Fast Medium|75
+227|29|FA4|Nahid|Rana|Bangladesh|BOWLER|RHB|RIGHT ARM Fast|75
+228|29|FA4|Olly|Stone|England|BOWLER|RHB|RIGHT ARM Fast|125
+229|29|FA4|Joshua|Tongue|England|BOWLER|RHB|RIGHT ARM Fast|100
+230|29|FA4|Sandeep|Warrier|India|BOWLER|RHB|RIGHT ARM Fast|75
+231|30|UBA4|Sachin|Dhas|India|BATTER|RHB|RIGHT ARM Off Spin|30
+232|30|UBA4|Miles|Hammond|England|BATTER|LHB|RIGHT ARM Off Spin|30
+233|30|UBA4|Ahammed|Imran|India|BATTER|LHB|RIGHT ARM Off Spin|30
+234|30|UBA4|Vishvarajsinh|Jadeja|India|BATTER|RHB|RIGHT ARM Off Spin|30
+235|30|UBA4|Ayaz|Khan|India|BATTER|LHB|LEFT ARM Slow Orthodox|30
+236|30|UBA4|Daniel|Lategan|England|BATTER|LHB|RIGHT ARM Off Spin|30
+237|30|UBA4|Siddhant|Rana|India|BATTER|RHB|RIGHT ARM Off Spin|30
+238|30|UBA4|Aaron|Varghese|India|BATTER|RHB|RIGHT ARM Off Spin|30
+239|31|UAL4|Atharva|Ankolekar|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+240|31|UAL4|Abdul|Bazith|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+241|31|UAL4|Karan|Lal|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+242|31|UAL4|Shams|Mulani|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+243|31|UAL4|Ripal|Patel|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+244|31|UAL4|Prince|Rai|India|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|30
+245|31|UAL4|Vivrant|Sharma|India|ALL-ROUNDER|LHB|RIGHT ARM Leg Spin|30
+246|31|UAL4|Utkarsh|Singh|India|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|30
+247|31|UAL4|Ayush|Vartak|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+248|31|UAL4|Sanjay|Yadav|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+249|32|UFA4|Sayed Irfan|Aftab|India|BOWLER|RHB|RIGHT ARM Fast|30
+250|32|UFA4|Esakkimuthu|Ayyakutti|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+251|32|UFA4|Praful|Hinge|India|BOWLER|RHB|RIGHT ARM Fast|30
+252|32|UFA4|Pankaj|Jaswal|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+253|32|UFA4|Kulwant|Khejroliya|India|BOWLER|LHB|LEFT ARM Fast Medium|30
+254|32|UFA4|Ravi|Kumar|India|BOWLER|LHB|LEFT ARM Medium|30
+255|32|UFA4|Rajan|Kumar|India|BOWLER|LHB|LEFT ARM Fast|30
+256|32|UFA4|Safvan|Patel|India|BOWLER|RHB|LEFT ARM Fast Medium|30
+257|32|UFA4|Ishan|Porel|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+258|33|USP4|Purav|Agarwal|India|BOWLER|RHB|RIGHT ARM Off Spin|30
+259|33|USP4|Jikku|Bright|India|BOWLER|RHB|RIGHT ARM Off Spin|30
+260|33|USP4|Yash|Dicholkar|India|BOWLER|RHB|LEFT ARM Slow Orthodox|30
+261|33|USP4|Arab|Gul|Afghanistan|BOWLER|RHB|RIGHT ARM Leg Spin|40
+262|33|USP4|Rakibul|Hasan|Bangladesh|BOWLER|LHB|LEFT ARM Slow Orthodox|30
+263|33|USP4|Traveen|Mathew|Sri Lanka|BOWLER|RHB|RIGHT ARM Off Spin|30
+264|33|USP4|Naman|Pushpak|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+265|33|USP4|Izaz|Sawariya|India|BOWLER|RHB|RIGHT ARM Leg Spin|30
+266|33|USP4|Roshan|Wagshare|India|BOWLER|RHB|LEFT ARM Slow Orthodox|30
+267|34|FA5|Wesley|Agar|Australia|BOWLER|RHB|RIGHT ARM Fast|75
+268|34|FA5|Binura|Fernando|Sri Lanka|BOWLER|RHB|LEFT ARM Fast Medium|75
+269|34|FA5|Md Shoriful|Islam|Bangladesh|BOWLER|LHB|LEFT ARM Fast Medium|75
+270|34|FA5|Joshua|Little|Ireland|BOWLER|RHB|LEFT ARM Fast Medium|75
+271|34|FA5|Obed|McCoy|West Indies|BOWLER|LHB|LEFT ARM Fast|75
+272|34|FA5|Billy|Stanlake|Australia|BOWLER|RHB|RIGHT ARM Fast|75
+273|35|UAL5|R.S|Ambrish|India|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|30
+274|35|UAL5|Nikhil|Chaudhary|Australia|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|40
+275|35|UAL5|Krains|Fuletra|India|ALL-ROUNDER|RHB|LEFT ARM Slow Unorthodox|30
+276|35|UAL5|Macneil|Noronha|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+277|35|UAL5|R|Rajkumar|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+278|35|UAL5|Ninad|Rathva|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+279|35|UAL5|Sunny|Sandhu|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+280|35|UAL5|Shivalik|Sharma|India|ALL-ROUNDER|LHB|RIGHT ARM Leg Spin|30
+281|35|UAL5|Siddharth|Yadav|India|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|30
+282|35|UAL5|R.Sonu|Yadav|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+283|36|UFA5|Waseem|Khanday|India|BOWLER|RHB|RIGHT ARM Fast|30
+284|36|UFA5|Atif|Mushtaq|India|BOWLER|LHB|RIGHT ARM Fast Medium|30
+285|36|UFA5|Atal|Rai|India|BOWLER|RHB|RIGHT ARM Fast|30
+286|36|UFA5|C.Rakshann|Readdi|India|BOWLER|RHB|RIGHT ARM Fast|30
+287|36|UFA5|Manish|Reddy|India|BOWLER|RHB|RIGHT ARM Fast|30
+288|36|UFA5|Nishanth|Saranu|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+289|36|UFA5|Deependra|Singh|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+290|36|UFA5|Rajat|Verma|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+291|36|UFA5|Rohit|Yadav|India|BOWLER|RHB|RIGHT ARM Fast|30
+292|37|UAL6|Emanjot|Chahal|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+293|37|UAL6|Shubhang|Hegde|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+294|37|UAL6|Bal|Krishna|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+295|37|UAL6|Vihaan|Malhotra|India|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|30
+296|37|UAL6|Khilan|Patel|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+297|37|UAL6|Delano|Potgieter|South Africa|ALL-ROUNDER|LHB|RIGHT ARM Medium|30
+298|37|UAL6|Hardik|Raj|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+299|37|UAL6|Sarthak|Ranjan|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+300|37|UAL6|Parth|Rekhade|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+301|37|UAL6|Tiaan|Van Vuuren|South Africa|ALL-ROUNDER|RHB|LEFT ARM Fast Medium|30
+302|38|UFA6|Shreevatsha|Acharya|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+303|38|UFA6|Sadek|Hussain|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+304|38|UFA6|Shubham|Kapse|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+305|38|UFA6|Aaqib|Khan|India|BOWLER|RHB|RIGHT ARM Fast Medium|30
+306|38|UFA6|Sabir|Khan|India|BOWLER|RHB|RIGHT ARM Fast|30
+307|38|UFA6|Bayanda|Majola|South Africa|BOWLER|LHB|RIGHT ARM Fast|30
+308|38|UFA6|Srihari|Nair|India|BOWLER|RHB|RIGHT ARM Fast|30
+309|38|UFA6|Brijesh|Sharma|India|BOWLER|RHB|RIGHT ARM Fast|30
+310|38|UFA6|Aman|Shekhawat|India|BOWLER|RHB|LEFT ARM Fast Medium|30
+311|39|UAL7|Himanshu|Bisht|India|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|30
+312|39|UAL7|Shreyan|Chakraborty|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+313|39|UAL7|Kanishk|Chouhan|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+314|39|UAL7|Mayank|Gusain|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+315|39|UAL7|Akash|Pugazhanthi|India|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|30
+316|39|UAL7|Abhimanyusingh|Rajput|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+317|39|UAL7|Shubham|Rana|India|ALL-ROUNDER|LHB|LEFT ARM Slow Unorthodox|30
+318|39|UAL7|Arpit|Rana|India|ALL-ROUNDER|LHB|RIGHT ARM Off Spin|30
+319|39|UAL7|Maramreddy|Reddy|India|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|30
+320|39|UAL7|Sagar|Solanki|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+321|40|UAL8|Aryaman Singh|Dhaliwal|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+322|40|UAL8|Daksh|Kamra|India|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|30
+323|40|UAL8|Vishal|Mandwal|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+324|40|UAL8|Arfaz|Mohammad|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+325|40|UAL8|Hemang|Patel|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+326|40|UAL8|Mridul|Surroch|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+327|40|UAL8|Anuj|Thakral|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+328|40|UAL8|Parth|Vats|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+329|40|UAL8|Lalit|Yadav|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+330|40|UAL8|Nitin Sai|Yadav|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+331|41|UAL9|Krish|Bhagat|India|ALL-ROUNDER|RHB|RIGHT ARM Fast|30
+332|41|UAL9|Prerit|Dutta|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+333|41|UAL9|Sammar|Gajjar|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+334|41|UAL9|Nasir|Lone|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+335|41|UAL9|Ishan|Mulchandani|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+336|41|UAL9|Akhil|Scaria|India|ALL-ROUNDER|LHB|RIGHT ARM Medium|30
+337|41|UAL9|Muhammed|Sharafuddeen|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+338|41|UAL9|K.Ajay|Singh|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+339|41|UAL9|Ritik|Tada|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+340|41|UAL9|Luckyrajsinh|Vaghela|India|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|30
+341|42|UAL10|Mohamed|Ali|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+342|42|UAL10|Madhav|Bajaj|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+343|42|UAL10|Akshu|Bajwa|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+344|42|UAL10|Varun Raj Singh|Bisht|India|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|30
+345|42|UAL10|Rishabh|Chauhan|India|ALL-ROUNDER|RHB|LEFT ARM Slow Orthodox|30
+346|42|UAL10|Jack|Edwards|Australia|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|50
+347|42|UAL10|Dian|Forrester|South Africa|ALL-ROUNDER|LHB|RIGHT ARM Medium|30
+348|42|UAL10|Dhurmil|Matkar|India|ALL-ROUNDER|LHB|LEFT ARM Slow Orthodox|30
+349|42|UAL10|Shiva|Singh|India|ALL-ROUNDER|RHB|LEFT ARM Slow Unorthodox|30
+350|42|UAL10|Parikshit|Valsangkar|India|ALL-ROUNDER|RHB|RIGHT ARM Leg Spin|30
+351|42|UAL10|Mani Sankar|Mura Singh|India|ALL-ROUNDER|LHB|RIGHT ARM Fast Medium|30
+352|42|UAL10|Virandeep|Singh|Malaysia|ALL-ROUNDER|RHB|LEFT ARM Slow Unorthodox|30
+353|42|UAL10|Chama|Milind|India|ALL-ROUNDER|LHB|LEFT ARM Fast Medium|30
+354|25|UWK3|K.L.|Shrijith|India|WICKETKEEPER|LHB||30
+355|28|AL4|Eathan|Bosch|South Africa|ALL-ROUNDER|RHB|RIGHT ARM Fast Medium|75
+356|28|AL4|Chris|Green|Australia|ALL-ROUNDER|RHB|RIGHT ARM Off Spin|75
+357|30|UBA4|Swastik|Chikara|India|BATTER|RHB|RIGHT ARM Off Spin|30
+358|30|UBA4|Rahul Raj|Namala|India|BATTER|RHB|RIGHT ARM Off Spin|30
+359|30|UBA4|Virat|Singh|India|BATTER|LHB|RIGHT ARM Off Spin|30

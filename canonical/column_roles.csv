@@ -1,0 +1,111 @@
+column,role
+season,known before the auction
+auction_date,known before the auction
+auction_type,known before the auction
+player,identifier / provenance
+player_key,identifier / provenance
+nationality,known before the auction
+overseas,known before the auction
+capped,known before the auction
+role,known before the auction (check LEAK3: some roles copied from later lists)
+role_source,identifier / provenance
+status,OUTCOME / do not use as predictor
+under_hammer,OUTCOME / do not use as predictor
+franchise_id,OUTCOME / do not use as predictor
+team_name_at_auction,OUTCOME / do not use as predictor
+base_price_lakh,known before the auction
+sold_price_lakh,OUTCOME / do not use as predictor
+sold_price_cr,OUTCOME / do not use as predictor
+price_to_base,OUTCOME / do not use as predictor
+share_of_season_spend,OUTCOME / do not use as predictor
+price_rank_in_season,OUTCOME / do not use as predictor
+currency_original,known before the auction
+fx_inr_per_usd,known before the auction
+base_price_usd,known before the auction
+sold_price_usd,OUTCOME / do not use as predictor
+base_source,identifier / provenance
+source,identifier / provenance
+unsold_list_coverage,identifier / provenance
+data_flag,identifier / provenance
+person_id,identifier / provenance
+match_method,identifier / provenance
+match_confidence,identifier / provenance
+ipl_career_matches,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bat_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bat_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bat_outs,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_fours,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_sixes,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bowl_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bowl_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_wickets,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_dots,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_catches,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_stumpings,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bat_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bat_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bowl_econ,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bowl_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_bowl_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_career_dot_pct,"known before the auction (match record; verified, see LEAK1)"
+ipl_seasons_played,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_season,"known before the auction (match record; verified, see LEAK1)"
+years_since_last_ipl,unclassified
+ipl_debut_season,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_matches,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bat_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bat_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bat_outs,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_fours,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_sixes,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bowl_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bowl_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_wickets,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_dots,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_catches,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_stumpings,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bat_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bat_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bowl_econ,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bowl_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_bowl_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_last_dot_pct,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_matches,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bat_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bat_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bat_outs,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_fours,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_sixes,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bowl_balls,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bowl_runs,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_wickets,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_dots,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_catches,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_stumpings,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bat_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bat_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bowl_econ,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bowl_avg,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_bowl_sr,"known before the auction (match record; verified, see LEAK1)"
+ipl_3yr_dot_pct,"known before the auction (match record; verified, see LEAK1)"
+last_ipl_franchise,"known before the auction (match record; verified, see LEAK1)"
+bought_by_last_franchise,OUTCOME / do not use as predictor
+smat_3yr_matches,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bat_runs,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bat_balls,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bat_outs,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_fours,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_sixes,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bowl_balls,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bowl_runs,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_wickets,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_dots,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_catches,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_stumpings,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bat_sr,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bat_avg,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bowl_econ,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bowl_avg,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_bowl_sr,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+smat_3yr_dot_pct,"known before the auction (match record; verified, see LEAK1) (coverage uneven by year, see SMAT1)"
+matched_to_cricsheet,"known before the auction (match record; verified, see LEAK1)"

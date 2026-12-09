@@ -1,0 +1,7 @@
+# cycle|status|team|name|I_or_O|salary_crore|note
+2019|REL|KKR|Vinay Kumar|I|NA|inferred: page summary says 8 KKR releases but lists 5; Cricsheet shows him playing for KKR in 2018
+2019|REL|KKR|Tom Curran|O|NA|inferred: same reason
+2019|REL|KKR|Mitchell Johnson|O|NA|inferred: same reason
+2020|REL|KKR|Robin Uthappa|I|6.4|inferred: page summary says 11 KKR releases but lists 9; Cricsheet shows him playing for KKR in 2019
+2020|REL|KKR|Piyush Chawla|I|4.2|inferred: same reason
+2023|REL|SRH|Shashank Singh|I|0.2|row was on the source page but missed when I copied it

@@ -1,0 +1,22 @@
+{
+ "min_squad": 18,
+ "max_squad": 25,
+ "max_overseas": 8,
+ "rtm": false,
+ "recall_rounds": 1,
+ "increments_lakh": [
+  [
+   0,
+   5
+  ],
+  [
+   100,
+   10
+  ],
+  [
+   200,
+   20
+  ]
+ ],
+ "notes": "min/max squad, overseas cap and no-RTM: Wisden and iplt20.com 2026 pages. Increment ladder: inferred from sold prices (every 2026 price is consistent with it); not an official rule text."
+}
